@@ -1,0 +1,93 @@
+/* Colours, faces, radii and shadows come from the theme (src/themes/); this file only arranges. */
+
+/* The entry: the poet in small capitals, the title under it in the poem's face. In a border, as an
+   entry over the poem; the left zone of a wide spread (folio.css) takes the border away */
+.entry {
+  padding: 0.75rem 1rem 0.875rem;
+  border: 1px solid var(--line-hover);
+  border-radius: var(--radius-note);
+}
+
+.entry-poet {
+  margin: 0;
+  font-family: var(--font-caps);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: 0.04em;
+  color: var(--ink-muted);
+}
+
+.entry-title {
+  margin: 0.25rem 0 0;
+  font-family: var(--font-text);
+  font-size: 1.375rem;
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+/* The running head: the entry again, on one line across the top of the screen, once the entry is
+   above it; it slides down as it comes, and up as it goes */
+.running-head {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 3;
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.375rem;
+  padding: 0.5rem 16px;
+  border-bottom: 1px solid var(--line);
+  background: var(--page);
+  white-space: nowrap;
+  transform: translateY(-100%);
+  visibility: hidden;
+  transition:
+    transform 200ms ease,
+    visibility 0s linear 200ms;
+}
+
+.running-head[data-shown="true"] {
+  transform: none;
+  visibility: visible;
+  transition: transform 200ms ease;
+}
+
+/* A long poet or title is cut short, never wrapped */
+.running-head-poet,
+.running-head-title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.running-head-poet {
+  font-family: var(--font-caps);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--ink-muted);
+}
+
+.running-head-dot {
+  flex: none;
+  font-family: var(--font-ui);
+  color: var(--ink-faint);
+}
+
+.running-head-title {
+  font-family: var(--font-text);
+  font-size: 0.9375rem;
+  font-style: italic;
+  color: var(--ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .running-head,
+  .running-head[data-shown="true"] {
+    transition: none;
+  }
+}

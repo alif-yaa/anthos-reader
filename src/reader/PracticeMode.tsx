@@ -24,13 +24,13 @@ export function PracticeMode({
   material,
   materials,
   layout,
-  topBar,
+  tools,
 }: {
   practice: Practice
   material: Material
   materials: Materials
   layout: PageOrSpread
-  topBar: (locked: boolean) => ReactNode
+  tools: (locked: boolean) => ReactNode
 }) {
   const notebook = useNotebook(practice.text)
   const run = useRun(practice, notebook.notes)
@@ -88,7 +88,8 @@ export function PracticeMode({
   return (
     <Layout
       layout={layout}
-      topBar={topBar(locked)}
+      poem={material.poem}
+      tools={tools(locked)}
       dev={import.meta.env.DEV && <DevPanel practice={practice} run={run} notes={notebook.notes} />}
       page={<ViewerPage {...viewer} />}
       notes={listed || picked ? <ViewerNotes {...viewer} /> : null}

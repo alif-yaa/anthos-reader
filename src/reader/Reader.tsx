@@ -96,11 +96,11 @@ export function Reader({ file, mode: asked }: { file: string; mode: ModeName }) 
         <PracticeMode
           key={fingerprintOfPractice(mode.practice)}
           practice={mode.practice}
-          topBar={pen}
+          tools={pen}
           {...parts}
         />
       ) : (
-        <AnnotateMode text={file} topBar={pen(false)} {...parts} />
+        <AnnotateMode text={file} tools={pen(false)} {...parts} />
       )
   }
 

@@ -20,13 +20,13 @@ export function AnnotateMode({
   material,
   materials,
   layout,
-  topBar,
+  tools,
 }: {
   text: string
   material: Material
   materials: Materials
   layout: PageOrSpread
-  topBar: ReactNode
+  tools: ReactNode
 }) {
   const notebook = useNotebook(text)
   const frame = useMemo(
@@ -66,7 +66,8 @@ export function AnnotateMode({
   return (
     <Layout
       layout={layout}
-      topBar={topBar}
+      poem={material.poem}
+      tools={tools}
       page={<ViewerPage {...viewer} />}
       notes={<ViewerNotes {...viewer} />}
       notesAs="list"

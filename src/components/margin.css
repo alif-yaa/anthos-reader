@@ -1,11 +1,13 @@
 /* Colours, faces, radii and shadows come from the theme (src/themes/); this file only arranges. */
 
-/* Spread: the margin stays in view, level with the title, and scrolls on its own, never the poem.
-   7rem is the reader's padding above (3rem) and below (4rem), so the margin always fits the window.
-   It is always as tall as that, however little it holds, so that its rule divides the poem from the
-   margin the whole height of the window */
+/* Spread: the margin stays in view, level with the poem's column, and scrolls on its own, never the
+   poem. 7rem is the reader's padding above (3rem) and below (4rem), so the margin always fits the
+   window. It is always as tall as that, however little it holds, so that its rule divides the poem
+   from the margin the whole height of the window */
 .margin {
   grid-area: margin;
+  display: flex;
+  flex-direction: column;
   padding-left: 2rem;
   border-left: 1px solid var(--line);
   font-family: var(--font-ui);
@@ -15,17 +17,31 @@
   position: sticky;
   top: 3rem;
   height: calc(100dvh - 7rem);
+}
+
+/* The head: what stays at the top of the margin, at the right, as the rest scrolls */
+.margin-head {
+  flex: none;
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1rem;
+}
+
+/* What scrolls, under the head */
+.margin-scroll {
+  flex: 1;
+  min-height: 0;
   overflow-y: auto;
   /* No scrollbar: the edges say there is more */
   scrollbar-width: none;
 }
 
-.margin::-webkit-scrollbar {
+.margin-scroll::-webkit-scrollbar {
   display: none;
 }
 
 /* With nothing to scroll, it would hold the scrolls over it and do nothing with them */
-.margin[data-scrolls="true"] {
+.margin-scroll[data-scrolls="true"] {
   overscroll-behavior: contain;
 }
 
@@ -39,8 +55,8 @@
 /* While more lies above or below what the margin shows, that edge fades into the page, as a page
    turns under: the fades stay at the edges as the margin scrolls, over what it holds but not its
    rule, and take no taps */
-.margin::before,
-.margin::after {
+.margin-scroll::before,
+.margin-scroll::after {
   content: "";
   position: sticky;
   z-index: 1;
@@ -51,26 +67,26 @@
   transition: opacity 200ms ease;
 }
 
-.margin::before {
+.margin-scroll::before {
   top: 0;
   margin-bottom: -2.5rem;
   background: linear-gradient(var(--page), transparent);
 }
 
-.margin::after {
+.margin-scroll::after {
   bottom: 0;
   margin-top: -2.5rem;
   background: linear-gradient(transparent, var(--page));
 }
 
-.margin[data-above="true"]::before,
-.margin[data-below="true"]::after {
+.margin-scroll[data-above="true"]::before,
+.margin-scroll[data-below="true"]::after {
   opacity: 1;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .margin::before,
-  .margin::after {
+  .margin-scroll::before,
+  .margin-scroll::after {
     transition: none;
   }
 }

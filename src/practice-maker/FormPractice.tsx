@@ -3,6 +3,7 @@ import { assertNever } from "../assertNever"
 import { BackLink } from "../components/BackLink"
 import { Button } from "../components/controls"
 import { Dock } from "../components/Dock"
+import { Entry } from "../components/Entry"
 import { Folio, FolioText, Message } from "../components/Folio"
 import { usePlatform, type PageOrSpread } from "../components/usePlatform"
 import { useScrolls } from "../components/useScrolls"
@@ -432,7 +433,10 @@ function Maker({
           </details>
         )}
       </div>
-      <FolioText top={<p className="form-caption">{captionOf(practice, selection, composing)}</p>}>
+      <FolioText
+        top={<p className="form-caption">{captionOf(practice, selection, composing)}</p>}
+        entry={<Entry poet={material.poem.author} title={material.poem.title} />}
+      >
         <ViewerPage projection={scene.viewer} materials={materials} send={toViewer} />
       </FolioText>
       <div className="form-card-column" ref={cardColumn}>

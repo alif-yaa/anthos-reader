@@ -10,7 +10,6 @@ import { gapRangesOn, pickRangesOn } from "./gaps"
 import { NotesBlock } from "./NotesBlock"
 import { PoemBlock } from "./PoemBlock"
 import type { ViewerProjection, ViewerProtocol } from "../scenes/types"
-import { TitleBlock } from "./TitleBlock"
 import { useChoosing } from "./useChoosing"
 import "./viewer.css"
 import type { Note, Span } from "../../material/types"
@@ -23,7 +22,7 @@ interface ViewerProps {
   send: (message: ViewerProtocol["toScene"]) => void
 }
 
-/** The viewer's page: the projection's text, its title and its poem. Marked, its highlights can be
+/** The viewer's page: the projection's text, its poem. Marked, its highlights can be
  * tapped; listed, the open note's words are marked, and the poem is only read; disclosed, the
  * open note's words, the note being read, are marked and swept in, and the poem is only read. Either way the
  * chosen targets are drawn, and while choosing is on the reader chooses passages of the poem here,
@@ -70,30 +69,27 @@ export function ViewerPage({ projection, materials, send }: ViewerProps) {
   }
 
   return (
-    <>
-      <TitleBlock poem={poem} />
-      <div ref={area} className="choosing-area" data-choosing={projection.choosing}>
-        {projection.kind === "marked" ? (
-          <PoemBlock
-            poem={poem}
-            rangesOn={rangesOn}
-            marked={projection.marked}
-            open={projection.open}
-            onTapNote={(note) => send({ kind: "tapNote", note })}
-            {...drawn}
-          />
-        ) : (
-          <PoemBlock
-            poem={poem}
-            rangesOn={rangesOn}
-            marked={projection.open === null ? [] : [projection.open]}
-            open={projection.open}
-            sweep={projection.kind === "disclosed"}
-            {...drawn}
-          />
-        )}
-      </div>
-    </>
+    <div ref={area} className="choosing-area" data-choosing={projection.choosing}>
+      {projection.kind === "marked" ? (
+        <PoemBlock
+          poem={poem}
+          rangesOn={rangesOn}
+          marked={projection.marked}
+          open={projection.open}
+          onTapNote={(note) => send({ kind: "tapNote", note })}
+          {...drawn}
+        />
+      ) : (
+        <PoemBlock
+          poem={poem}
+          rangesOn={rangesOn}
+          marked={projection.open === null ? [] : [projection.open]}
+          open={projection.open}
+          sweep={projection.kind === "disclosed"}
+          {...drawn}
+        />
+      )}
+    </div>
   )
 }
 

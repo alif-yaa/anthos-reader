@@ -8,14 +8,73 @@
   padding: 3rem 16px 4rem 3rem; /* left padding leaves room for line numbers */
 }
 
-/* C: spread */
+/* C: spread. Too narrow for three zones, two: the way back and the entry over the poem, and the
+   margin beside them both */
 .folio[data-layout="spread"] {
   grid-template-columns: minmax(0, 1fr) minmax(18rem, 24rem);
-  grid-template-areas: "text margin";
+  grid-template-rows: auto 1fr;
+  grid-template-areas: "side margin" "text margin";
   column-gap: 2rem;
   max-width: 72rem;
   margin-inline: auto;
   padding-inline: 3rem;
+}
+
+.folio-side {
+  grid-area: side;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* The chevron lined up with the zone's edge */
+.folio-side .back-link {
+  align-self: flex-start;
+  margin-left: -0.5rem;
+}
+
+/* Wide enough, three zones, each parted from the next by a rule the whole height of the window: the
+   way back and the entry, which stay in view; the poem, which scrolls; and the margin. The entry
+   loses its border, and the poem starts level with it, under the way back's height */
+@media (min-width: 75rem) {
+  .folio[data-layout="spread"] {
+    grid-template-columns: minmax(10rem, 13rem) minmax(0, 1fr) minmax(18rem, 24rem);
+    grid-template-rows: auto;
+    grid-template-areas: "side text margin";
+    max-width: 88rem;
+  }
+
+  .folio[data-layout="spread"] .folio-side {
+    align-self: start;
+    position: sticky;
+    top: 3rem;
+    height: calc(100dvh - 7rem);
+    margin-bottom: 0;
+    padding-right: 2rem;
+    border-right: 1px solid var(--line);
+    overflow-y: auto;
+    scrollbar-width: none;
+  }
+
+  .folio[data-layout="spread"] .folio-side .entry {
+    padding: 0;
+    border: 0;
+  }
+
+  .folio[data-layout="spread"] .folio-side + .folio-text {
+    padding-top: calc(44px + 1rem);
+  }
+}
+
+/* The entry at the head of the page, two of the poem's lines apart from it. On a page, its border
+   reaches into the line numbers' room, so that it spans the poem with its numbers */
+.folio-page > .entry {
+  margin-bottom: 2lh;
+}
+
+.folio[data-layout="page"] .folio-page > .entry {
+  margin-left: calc(16px - 3rem);
 }
 
 /* Page layout: room at the foot, so lines under the sheet can be scrolled clear of it */
@@ -31,15 +90,15 @@
   grid-area: text;
 }
 
-/* The top bar: back to the library at the left of the text column, the mode toggle at its right. It
-   rises into the reader's top padding, so the poem moves down only a little; the negative inline
-   margin lines the chevron up with the column's edge. */
+/* The top bar, on a page: back to the library at the left, the tools at the right. It rises into the
+   reader's top padding, so the poem moves down only a little; like the entry under it, it reaches
+   into the line numbers' room, and its chevron lines up with the entry's border. */
 .folio-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 0.5rem;
-  margin: -2rem 0 1rem -0.5rem;
+  margin: -2rem 0 1rem calc(16px - 3rem - 0.5rem);
 }
 
 /* What is at the right of the top bar, side by side */
@@ -57,9 +116,13 @@ html:has(.bottom-sheet[data-open="true"]) {
   scroll-padding-bottom: calc(var(--sheet-height) + 1rem);
 }
 
-/* Room above whatever scrolls into view, in both layouts */
+/* Room above whatever scrolls into view, in both layouts, and below the running head, if any */
 html {
   scroll-padding-top: 2rem;
+}
+
+html:has(.running-head) {
+  scroll-padding-top: 3.5rem;
 }
 
 /* Centre title and poem together by the longest line; keep both left-aligned */
