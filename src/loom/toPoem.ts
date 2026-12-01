@@ -1,19 +1,19 @@
 import { textOf } from "../material/spans"
 import type { Line, Poem, Stanza } from "../material/types"
-import { DISPLAY, LINE, POEM, STANZA } from "./display"
+import { DISPLAY, LINE, STANZA, VERSE_PASSAGE } from "./display"
 import type { LoomUnit, LoomTextualComplex } from "./types"
 import { SchemaTree, schemaOfKind, spanOf, substrateOf } from "./textualComplex"
 
-/** The poem from a loom textual complex: the poems, stanzas and lines of its display
- * schema, each line's text cut from the substrate by its span, and the textual complex's
- * metadata. */
+/** The poem from a loom textual complex: the stanzas and lines of every verse passage of its
+ * display schema, in order, each line's text cut from the substrate by its span, and the textual
+ * complex's metadata. */
 export function toPoem(textualComplex: LoomTextualComplex): Poem {
   const substrate = substrateOf(textualComplex)
   const tree = new SchemaTree(schemaOfKind(textualComplex, DISPLAY).schema)
   const ranked = (units: LoomUnit[], rank: string) => units.filter((unit) => unit.rank === rank)
 
-  const stanzas: Stanza[] = ranked(tree.roots(), POEM).flatMap((poem) =>
-    ranked(tree.children(poem), STANZA).map((stanza) => ({
+  const stanzas: Stanza[] = ranked(tree.roots(), VERSE_PASSAGE).flatMap((passage) =>
+    ranked(tree.children(passage), STANZA).map((stanza) => ({
       lines: ranked(tree.children(stanza), LINE).map((line): Line => ({
         id: line.id,
         text: textOf(substrate, spanOf(line)),

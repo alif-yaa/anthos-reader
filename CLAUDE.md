@@ -46,6 +46,7 @@ npx tsc -b --noEmit   # type-check (strict, noUncheckedIndexedAccess, exactOptio
 npm run lint          # oxlint
 npm run format:check  # prettier (no semicolons, 100 columns)
 npm run build         # type-check and build
+npm run corpus        # compile corpus/ into text-data/ with loom (LOOM_SYNTHESIS in .env.local)
 ```
 
 Before calling a change done, run the tests, the type-check, the lint and the format check.
@@ -54,6 +55,6 @@ Before calling a change done, run the tests, the type-check, the lint and the fo
 
 - Tests live in a `test/` folder beside the code they test (`src/runner/test/step.test.ts`). Test names read as sentences about behaviour.
 - Comments are full sentences stating a contract: what a function takes and gives, its edge cases, and why a subtle choice was made. They do not restate `CONCEPT.md`: no file headers explaining the layers or which layer may know what.
-- Texts are in `text-data/`, as loom textual complexes. They are not in git.
+- The texts' loom sources are in `corpus/`, one folder per text (any folder with a `meta.toml`). `text-data/` holds what loom compiles from them, as JSON. Both are in git.
 - Practices are in `practice-data/`, as practice files, in git.
 - Notes about plans and past decisions are kept outside the repo, in `../anthos-reader-notes/`.

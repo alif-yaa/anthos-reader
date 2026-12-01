@@ -1,16 +1,24 @@
-// The JSON loom writes for one textual complex: loom/src/exports/textual_complex_json.py, format_version 1.
+// The JSON loom writes for one textual complex: loom/src/exports/textual_complex_json.py, format_version 2.
 
-/** [index of the line in `lines`, character offset within that line] */
-export type LoomPosition = [line: number, offset: number]
+/** [index of the block, counted through every passage's blocks in order, character offset within
+ * that block]. In a verse text a block is a line. */
+export type LoomPosition = [block: number, offset: number]
 
 export interface LoomSpan {
   start: LoomPosition
   end: LoomPosition
 }
 
-export interface LoomLine {
+/** One block of a passage: in verse, a line. */
+export interface LoomBlock {
   id: string
   text: string
+}
+
+/** A passage of the text, and its blocks, in order. */
+export interface LoomPassage {
+  id: string
+  blocks: LoomBlock[]
 }
 
 export interface LoomUnit extends LoomSpan {
@@ -32,9 +40,8 @@ export interface LoomAtom extends LoomSpan {
 
 export interface LoomAnnotation {
   targets: LoomSpan[]
-  tags?: string[]
+  tags: string[]
   body: string
-  id?: string | null
 }
 
 export interface LoomMetadata {
@@ -45,10 +52,10 @@ export interface LoomMetadata {
 
 export interface LoomTextualComplex {
   format: "loom-textual-complex"
-  format_version: 1
+  format_version: 2
   name: string | null
   metadata: LoomMetadata
-  lines: LoomLine[]
+  passages: LoomPassage[]
   schemata: Record<string, LoomSchema>
   atoms: LoomAtom[]
   annotations: Record<string, LoomAnnotation[]>

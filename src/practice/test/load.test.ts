@@ -23,7 +23,7 @@ describe("practice-data/first-reading.json", () => {
   )!
 
   it("is a practice for Dickinson's poem that can run on its lines", () => {
-    expect(firstReading.text).toBe("dickinson")
+    expect(firstReading.text).toBe("dickinson_poem-359")
     expect(problemsOf(firstReading, { substrate: { lines: DICKINSON }, words: [] })).toEqual([])
   })
 

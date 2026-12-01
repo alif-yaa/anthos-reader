@@ -1,6 +1,6 @@
 {
   "format": "loom-textual-complex",
-  "format_version": 1,
+  "format_version": 2,
   "name": "poem-359",
   "metadata": {
     "title": "Poem 159",
@@ -13,86 +13,91 @@
       ]
     }
   },
-  "lines": [
+  "passages": [
     {
-      "id": "l1",
-      "text": "A Bird, came down the Walk -"
-    },
-    {
-      "id": "l2",
-      "text": "He did not know I saw -"
-    },
-    {
-      "id": "l3",
-      "text": "He bit an Angle Worm in halves"
-    },
-    {
-      "id": "l4",
-      "text": "And ate the fellow, raw,"
-    },
-    {
-      "id": "l5",
-      "text": "And then, he drank a Dew"
-    },
-    {
-      "id": "l6",
-      "text": "From a convenient Grass -"
-    },
-    {
-      "id": "l7",
-      "text": "And then hopped sidewise to the Wall"
-    },
-    {
-      "id": "l8",
-      "text": "To let a Beetle pass -"
-    },
-    {
-      "id": "l9",
-      "text": "He glanced with rapid eyes,"
-    },
-    {
-      "id": "l10",
-      "text": "That hurried all abroad -"
-    },
-    {
-      "id": "l11",
-      "text": "They looked like frightened Beads, I thought,"
-    },
-    {
-      "id": "l12",
-      "text": "He stirred his Velvet Head. -"
-    },
-    {
-      "id": "l13",
-      "text": "Like one in danger, Cautious,"
-    },
-    {
-      "id": "l14",
-      "text": "I offered him a Crumb,"
-    },
-    {
-      "id": "l15",
-      "text": "And he unrolled his feathers,"
-    },
-    {
-      "id": "l16",
-      "text": "And rowed him softer Home -"
-    },
-    {
-      "id": "l17",
-      "text": "Than Oars divide the Ocean,"
-    },
-    {
-      "id": "l18",
-      "text": "Too silver for a seam,"
-    },
-    {
-      "id": "l19",
-      "text": "Or Butterflies, off Banks of Noon,"
-    },
-    {
-      "id": "l20",
-      "text": "Leap, plashless as they swim."
+      "id": "vp",
+      "blocks": [
+        {
+          "id": "l1",
+          "text": "A Bird, came down the Walk -"
+        },
+        {
+          "id": "l2",
+          "text": "He did not know I saw -"
+        },
+        {
+          "id": "l3",
+          "text": "He bit an Angle Worm in halves"
+        },
+        {
+          "id": "l4",
+          "text": "And ate the fellow, raw,"
+        },
+        {
+          "id": "l5",
+          "text": "And then, he drank a Dew"
+        },
+        {
+          "id": "l6",
+          "text": "From a convenient Grass -"
+        },
+        {
+          "id": "l7",
+          "text": "And then hopped sidewise to the Wall"
+        },
+        {
+          "id": "l8",
+          "text": "To let a Beetle pass -"
+        },
+        {
+          "id": "l9",
+          "text": "He glanced with rapid eyes,"
+        },
+        {
+          "id": "l10",
+          "text": "That hurried all abroad -"
+        },
+        {
+          "id": "l11",
+          "text": "They looked like frightened Beads, I thought,"
+        },
+        {
+          "id": "l12",
+          "text": "He stirred his Velvet Head. -"
+        },
+        {
+          "id": "l13",
+          "text": "Like one in danger, Cautious,"
+        },
+        {
+          "id": "l14",
+          "text": "I offered him a Crumb,"
+        },
+        {
+          "id": "l15",
+          "text": "And he unrolled his feathers,"
+        },
+        {
+          "id": "l16",
+          "text": "And rowed him softer Home -"
+        },
+        {
+          "id": "l17",
+          "text": "Than Oars divide the Ocean,"
+        },
+        {
+          "id": "l18",
+          "text": "Too silver for a seam,"
+        },
+        {
+          "id": "l19",
+          "text": "Or Butterflies, off Banks of Noon,"
+        },
+        {
+          "id": "l20",
+          "text": "Leap, plashless as they swim."
+        }
+      ]
     }
   ],
   "schemata": {
@@ -100,8 +105,8 @@
       "kind": "display",
       "units": [
         {
-          "id": "poem",
-          "rank": "poem",
+          "id": "vp",
+          "rank": "verse-passage",
           "start": [
             0,
             0
@@ -125,7 +130,7 @@
             24
           ],
           "value": null,
-          "parent": "poem"
+          "parent": "vp"
         },
         {
           "id": "l1",
@@ -195,7 +200,7 @@
             22
           ],
           "value": null,
-          "parent": "poem"
+          "parent": "vp"
         },
         {
           "id": "l5",
@@ -265,7 +270,7 @@
             29
           ],
           "value": null,
-          "parent": "poem"
+          "parent": "vp"
         },
         {
           "id": "l9",
@@ -335,7 +340,7 @@
             27
           ],
           "value": null,
-          "parent": "poem"
+          "parent": "vp"
         },
         {
           "id": "l13",
@@ -405,7 +410,7 @@
             29
           ],
           "value": null,
-          "parent": "poem"
+          "parent": "vp"
         },
         {
           "id": "l17",
@@ -469,20 +474,6 @@
       "kind": "word-tokens",
       "units": [
         {
-          "id": "l1",
-          "rank": "line",
-          "start": [
-            0,
-            0
-          ],
-          "end": [
-            0,
-            26
-          ],
-          "value": null,
-          "parent": null
-        },
-        {
           "id": "l1.w1",
           "rank": "word",
           "start": [
@@ -494,7 +485,7 @@
             1
           ],
           "value": null,
-          "parent": "l1"
+          "parent": null
         },
         {
           "id": "l1.w2",
@@ -508,7 +499,7 @@
             6
           ],
           "value": null,
-          "parent": "l1"
+          "parent": null
         },
         {
           "id": "l1.w3",
@@ -522,7 +513,7 @@
             12
           ],
           "value": null,
-          "parent": "l1"
+          "parent": null
         },
         {
           "id": "l1.w4",
@@ -536,7 +527,7 @@
             17
           ],
           "value": null,
-          "parent": "l1"
+          "parent": null
         },
         {
           "id": "l1.w5",
@@ -550,7 +541,7 @@
             21
           ],
           "value": null,
-          "parent": "l1"
+          "parent": null
         },
         {
           "id": "l1.w6",
@@ -562,20 +553,6 @@
           "end": [
             0,
             26
-          ],
-          "value": null,
-          "parent": "l1"
-        },
-        {
-          "id": "l2",
-          "rank": "line",
-          "start": [
-            1,
-            0
-          ],
-          "end": [
-            1,
-            21
           ],
           "value": null,
           "parent": null
@@ -592,7 +569,7 @@
             2
           ],
           "value": null,
-          "parent": "l2"
+          "parent": null
         },
         {
           "id": "l2.w2",
@@ -606,7 +583,7 @@
             6
           ],
           "value": null,
-          "parent": "l2"
+          "parent": null
         },
         {
           "id": "l2.w3",
@@ -620,7 +597,7 @@
             10
           ],
           "value": null,
-          "parent": "l2"
+          "parent": null
         },
         {
           "id": "l2.w4",
@@ -634,7 +611,7 @@
             15
           ],
           "value": null,
-          "parent": "l2"
+          "parent": null
         },
         {
           "id": "l2.w5",
@@ -648,7 +625,7 @@
             17
           ],
           "value": null,
-          "parent": "l2"
+          "parent": null
         },
         {
           "id": "l2.w6",
@@ -660,20 +637,6 @@
           "end": [
             1,
             21
-          ],
-          "value": null,
-          "parent": "l2"
-        },
-        {
-          "id": "l3",
-          "rank": "line",
-          "start": [
-            2,
-            0
-          ],
-          "end": [
-            2,
-            30
           ],
           "value": null,
           "parent": null
@@ -690,7 +653,7 @@
             2
           ],
           "value": null,
-          "parent": "l3"
+          "parent": null
         },
         {
           "id": "l3.w2",
@@ -704,7 +667,7 @@
             6
           ],
           "value": null,
-          "parent": "l3"
+          "parent": null
         },
         {
           "id": "l3.w3",
@@ -718,7 +681,7 @@
             9
           ],
           "value": null,
-          "parent": "l3"
+          "parent": null
         },
         {
           "id": "l3.w4",
@@ -732,7 +695,7 @@
             15
           ],
           "value": null,
-          "parent": "l3"
+          "parent": null
         },
         {
           "id": "l3.w5",
@@ -746,7 +709,7 @@
             20
           ],
           "value": null,
-          "parent": "l3"
+          "parent": null
         },
         {
           "id": "l3.w6",
@@ -760,7 +723,7 @@
             23
           ],
           "value": null,
-          "parent": "l3"
+          "parent": null
         },
         {
           "id": "l3.w7",
@@ -772,20 +735,6 @@
           "end": [
             2,
             30
-          ],
-          "value": null,
-          "parent": "l3"
-        },
-        {
-          "id": "l4",
-          "rank": "line",
-          "start": [
-            3,
-            0
-          ],
-          "end": [
-            3,
-            23
           ],
           "value": null,
           "parent": null
@@ -802,7 +751,7 @@
             3
           ],
           "value": null,
-          "parent": "l4"
+          "parent": null
         },
         {
           "id": "l4.w2",
@@ -816,7 +765,7 @@
             7
           ],
           "value": null,
-          "parent": "l4"
+          "parent": null
         },
         {
           "id": "l4.w3",
@@ -830,7 +779,7 @@
             11
           ],
           "value": null,
-          "parent": "l4"
+          "parent": null
         },
         {
           "id": "l4.w4",
@@ -844,7 +793,7 @@
             18
           ],
           "value": null,
-          "parent": "l4"
+          "parent": null
         },
         {
           "id": "l4.w5",
@@ -856,20 +805,6 @@
           "end": [
             3,
             23
-          ],
-          "value": null,
-          "parent": "l4"
-        },
-        {
-          "id": "l5",
-          "rank": "line",
-          "start": [
-            4,
-            0
-          ],
-          "end": [
-            4,
-            24
           ],
           "value": null,
           "parent": null
@@ -886,7 +821,7 @@
             3
           ],
           "value": null,
-          "parent": "l5"
+          "parent": null
         },
         {
           "id": "l5.w2",
@@ -900,7 +835,7 @@
             8
           ],
           "value": null,
-          "parent": "l5"
+          "parent": null
         },
         {
           "id": "l5.w3",
@@ -914,7 +849,7 @@
             12
           ],
           "value": null,
-          "parent": "l5"
+          "parent": null
         },
         {
           "id": "l5.w4",
@@ -928,7 +863,7 @@
             18
           ],
           "value": null,
-          "parent": "l5"
+          "parent": null
         },
         {
           "id": "l5.w5",
@@ -942,7 +877,7 @@
             20
           ],
           "value": null,
-          "parent": "l5"
+          "parent": null
         },
         {
           "id": "l5.w6",
@@ -954,20 +889,6 @@
           "end": [
             4,
             24
-          ],
-          "value": null,
-          "parent": "l5"
-        },
-        {
-          "id": "l6",
-          "rank": "line",
-          "start": [
-            5,
-            0
-          ],
-          "end": [
-            5,
-            23
           ],
           "value": null,
           "parent": null
@@ -984,7 +905,7 @@
             4
           ],
           "value": null,
-          "parent": "l6"
+          "parent": null
         },
         {
           "id": "l6.w2",
@@ -998,7 +919,7 @@
             6
           ],
           "value": null,
-          "parent": "l6"
+          "parent": null
         },
         {
           "id": "l6.w3",
@@ -1012,7 +933,7 @@
             17
           ],
           "value": null,
-          "parent": "l6"
+          "parent": null
         },
         {
           "id": "l6.w4",
@@ -1024,20 +945,6 @@
           "end": [
             5,
             23
-          ],
-          "value": null,
-          "parent": "l6"
-        },
-        {
-          "id": "l7",
-          "rank": "line",
-          "start": [
-            6,
-            0
-          ],
-          "end": [
-            6,
-            36
           ],
           "value": null,
           "parent": null
@@ -1054,7 +961,7 @@
             3
           ],
           "value": null,
-          "parent": "l7"
+          "parent": null
         },
         {
           "id": "l7.w2",
@@ -1068,7 +975,7 @@
             8
           ],
           "value": null,
-          "parent": "l7"
+          "parent": null
         },
         {
           "id": "l7.w3",
@@ -1082,7 +989,7 @@
             15
           ],
           "value": null,
-          "parent": "l7"
+          "parent": null
         },
         {
           "id": "l7.w4",
@@ -1096,7 +1003,7 @@
             24
           ],
           "value": null,
-          "parent": "l7"
+          "parent": null
         },
         {
           "id": "l7.w5",
@@ -1110,7 +1017,7 @@
             27
           ],
           "value": null,
-          "parent": "l7"
+          "parent": null
         },
         {
           "id": "l7.w6",
@@ -1124,7 +1031,7 @@
             31
           ],
           "value": null,
-          "parent": "l7"
+          "parent": null
         },
         {
           "id": "l7.w7",
@@ -1136,20 +1043,6 @@
           "end": [
             6,
             36
-          ],
-          "value": null,
-          "parent": "l7"
-        },
-        {
-          "id": "l8",
-          "rank": "line",
-          "start": [
-            7,
-            0
-          ],
-          "end": [
-            7,
-            20
           ],
           "value": null,
           "parent": null
@@ -1166,7 +1059,7 @@
             2
           ],
           "value": null,
-          "parent": "l8"
+          "parent": null
         },
         {
           "id": "l8.w2",
@@ -1180,7 +1073,7 @@
             6
           ],
           "value": null,
-          "parent": "l8"
+          "parent": null
         },
         {
           "id": "l8.w3",
@@ -1194,7 +1087,7 @@
             8
           ],
           "value": null,
-          "parent": "l8"
+          "parent": null
         },
         {
           "id": "l8.w4",
@@ -1208,7 +1101,7 @@
             15
           ],
           "value": null,
-          "parent": "l8"
+          "parent": null
         },
         {
           "id": "l8.w5",
@@ -1220,20 +1113,6 @@
           "end": [
             7,
             20
-          ],
-          "value": null,
-          "parent": "l8"
-        },
-        {
-          "id": "l9",
-          "rank": "line",
-          "start": [
-            8,
-            0
-          ],
-          "end": [
-            8,
-            26
           ],
           "value": null,
           "parent": null
@@ -1250,7 +1129,7 @@
             2
           ],
           "value": null,
-          "parent": "l9"
+          "parent": null
         },
         {
           "id": "l9.w2",
@@ -1264,7 +1143,7 @@
             10
           ],
           "value": null,
-          "parent": "l9"
+          "parent": null
         },
         {
           "id": "l9.w3",
@@ -1278,7 +1157,7 @@
             15
           ],
           "value": null,
-          "parent": "l9"
+          "parent": null
         },
         {
           "id": "l9.w4",
@@ -1292,7 +1171,7 @@
             21
           ],
           "value": null,
-          "parent": "l9"
+          "parent": null
         },
         {
           "id": "l9.w5",
@@ -1304,20 +1183,6 @@
           "end": [
             8,
             26
-          ],
-          "value": null,
-          "parent": "l9"
-        },
-        {
-          "id": "l10",
-          "rank": "line",
-          "start": [
-            9,
-            0
-          ],
-          "end": [
-            9,
-            23
           ],
           "value": null,
           "parent": null
@@ -1334,7 +1199,7 @@
             4
           ],
           "value": null,
-          "parent": "l10"
+          "parent": null
         },
         {
           "id": "l10.w2",
@@ -1348,7 +1213,7 @@
             12
           ],
           "value": null,
-          "parent": "l10"
+          "parent": null
         },
         {
           "id": "l10.w3",
@@ -1362,7 +1227,7 @@
             16
           ],
           "value": null,
-          "parent": "l10"
+          "parent": null
         },
         {
           "id": "l10.w4",
@@ -1374,20 +1239,6 @@
           "end": [
             9,
             23
-          ],
-          "value": null,
-          "parent": "l10"
-        },
-        {
-          "id": "l11",
-          "rank": "line",
-          "start": [
-            10,
-            0
-          ],
-          "end": [
-            10,
-            44
           ],
           "value": null,
           "parent": null
@@ -1404,7 +1255,7 @@
             4
           ],
           "value": null,
-          "parent": "l11"
+          "parent": null
         },
         {
           "id": "l11.w2",
@@ -1418,7 +1269,7 @@
             11
           ],
           "value": null,
-          "parent": "l11"
+          "parent": null
         },
         {
           "id": "l11.w3",
@@ -1432,7 +1283,7 @@
             16
           ],
           "value": null,
-          "parent": "l11"
+          "parent": null
         },
         {
           "id": "l11.w4",
@@ -1446,7 +1297,7 @@
             27
           ],
           "value": null,
-          "parent": "l11"
+          "parent": null
         },
         {
           "id": "l11.w5",
@@ -1460,7 +1311,7 @@
             33
           ],
           "value": null,
-          "parent": "l11"
+          "parent": null
         },
         {
           "id": "l11.w6",
@@ -1474,7 +1325,7 @@
             36
           ],
           "value": null,
-          "parent": "l11"
+          "parent": null
         },
         {
           "id": "l11.w7",
@@ -1486,20 +1337,6 @@
           "end": [
             10,
             44
-          ],
-          "value": null,
-          "parent": "l11"
-        },
-        {
-          "id": "l12",
-          "rank": "line",
-          "start": [
-            11,
-            0
-          ],
-          "end": [
-            11,
-            26
           ],
           "value": null,
           "parent": null
@@ -1516,7 +1353,7 @@
             2
           ],
           "value": null,
-          "parent": "l12"
+          "parent": null
         },
         {
           "id": "l12.w2",
@@ -1530,7 +1367,7 @@
             10
           ],
           "value": null,
-          "parent": "l12"
+          "parent": null
         },
         {
           "id": "l12.w3",
@@ -1544,7 +1381,7 @@
             14
           ],
           "value": null,
-          "parent": "l12"
+          "parent": null
         },
         {
           "id": "l12.w4",
@@ -1558,7 +1395,7 @@
             21
           ],
           "value": null,
-          "parent": "l12"
+          "parent": null
         },
         {
           "id": "l12.w5",
@@ -1570,20 +1407,6 @@
           "end": [
             11,
             26
-          ],
-          "value": null,
-          "parent": "l12"
-        },
-        {
-          "id": "l13",
-          "rank": "line",
-          "start": [
-            12,
-            0
-          ],
-          "end": [
-            12,
-            28
           ],
           "value": null,
           "parent": null
@@ -1600,7 +1423,7 @@
             4
           ],
           "value": null,
-          "parent": "l13"
+          "parent": null
         },
         {
           "id": "l13.w2",
@@ -1614,7 +1437,7 @@
             8
           ],
           "value": null,
-          "parent": "l13"
+          "parent": null
         },
         {
           "id": "l13.w3",
@@ -1628,7 +1451,7 @@
             11
           ],
           "value": null,
-          "parent": "l13"
+          "parent": null
         },
         {
           "id": "l13.w4",
@@ -1642,7 +1465,7 @@
             18
           ],
           "value": null,
-          "parent": "l13"
+          "parent": null
         },
         {
           "id": "l13.w5",
@@ -1654,20 +1477,6 @@
           "end": [
             12,
             28
-          ],
-          "value": null,
-          "parent": "l13"
-        },
-        {
-          "id": "l14",
-          "rank": "line",
-          "start": [
-            13,
-            0
-          ],
-          "end": [
-            13,
-            21
           ],
           "value": null,
           "parent": null
@@ -1684,7 +1493,7 @@
             1
           ],
           "value": null,
-          "parent": "l14"
+          "parent": null
         },
         {
           "id": "l14.w2",
@@ -1698,7 +1507,7 @@
             9
           ],
           "value": null,
-          "parent": "l14"
+          "parent": null
         },
         {
           "id": "l14.w3",
@@ -1712,7 +1521,7 @@
             13
           ],
           "value": null,
-          "parent": "l14"
+          "parent": null
         },
         {
           "id": "l14.w4",
@@ -1726,7 +1535,7 @@
             15
           ],
           "value": null,
-          "parent": "l14"
+          "parent": null
         },
         {
           "id": "l14.w5",
@@ -1738,20 +1547,6 @@
           "end": [
             13,
             21
-          ],
-          "value": null,
-          "parent": "l14"
-        },
-        {
-          "id": "l15",
-          "rank": "line",
-          "start": [
-            14,
-            0
-          ],
-          "end": [
-            14,
-            28
           ],
           "value": null,
           "parent": null
@@ -1768,7 +1563,7 @@
             3
           ],
           "value": null,
-          "parent": "l15"
+          "parent": null
         },
         {
           "id": "l15.w2",
@@ -1782,7 +1577,7 @@
             6
           ],
           "value": null,
-          "parent": "l15"
+          "parent": null
         },
         {
           "id": "l15.w3",
@@ -1796,7 +1591,7 @@
             15
           ],
           "value": null,
-          "parent": "l15"
+          "parent": null
         },
         {
           "id": "l15.w4",
@@ -1810,7 +1605,7 @@
             19
           ],
           "value": null,
-          "parent": "l15"
+          "parent": null
         },
         {
           "id": "l15.w5",
@@ -1822,20 +1617,6 @@
           "end": [
             14,
             28
-          ],
-          "value": null,
-          "parent": "l15"
-        },
-        {
-          "id": "l16",
-          "rank": "line",
-          "start": [
-            15,
-            0
-          ],
-          "end": [
-            15,
-            25
           ],
           "value": null,
           "parent": null
@@ -1852,7 +1633,7 @@
             3
           ],
           "value": null,
-          "parent": "l16"
+          "parent": null
         },
         {
           "id": "l16.w2",
@@ -1866,7 +1647,7 @@
             9
           ],
           "value": null,
-          "parent": "l16"
+          "parent": null
         },
         {
           "id": "l16.w3",
@@ -1880,7 +1661,7 @@
             13
           ],
           "value": null,
-          "parent": "l16"
+          "parent": null
         },
         {
           "id": "l16.w4",
@@ -1894,7 +1675,7 @@
             20
           ],
           "value": null,
-          "parent": "l16"
+          "parent": null
         },
         {
           "id": "l16.w5",
@@ -1906,20 +1687,6 @@
           "end": [
             15,
             25
-          ],
-          "value": null,
-          "parent": "l16"
-        },
-        {
-          "id": "l17",
-          "rank": "line",
-          "start": [
-            16,
-            0
-          ],
-          "end": [
-            16,
-            26
           ],
           "value": null,
           "parent": null
@@ -1936,7 +1703,7 @@
             4
           ],
           "value": null,
-          "parent": "l17"
+          "parent": null
         },
         {
           "id": "l17.w2",
@@ -1950,7 +1717,7 @@
             9
           ],
           "value": null,
-          "parent": "l17"
+          "parent": null
         },
         {
           "id": "l17.w3",
@@ -1964,7 +1731,7 @@
             16
           ],
           "value": null,
-          "parent": "l17"
+          "parent": null
         },
         {
           "id": "l17.w4",
@@ -1978,7 +1745,7 @@
             20
           ],
           "value": null,
-          "parent": "l17"
+          "parent": null
         },
         {
           "id": "l17.w5",
@@ -1990,20 +1757,6 @@
           "end": [
             16,
             26
-          ],
-          "value": null,
-          "parent": "l17"
-        },
-        {
-          "id": "l18",
-          "rank": "line",
-          "start": [
-            17,
-            0
-          ],
-          "end": [
-            17,
-            21
           ],
           "value": null,
           "parent": null
@@ -2020,7 +1773,7 @@
             3
           ],
           "value": null,
-          "parent": "l18"
+          "parent": null
         },
         {
           "id": "l18.w2",
@@ -2034,7 +1787,7 @@
             10
           ],
           "value": null,
-          "parent": "l18"
+          "parent": null
         },
         {
           "id": "l18.w3",
@@ -2048,7 +1801,7 @@
             14
           ],
           "value": null,
-          "parent": "l18"
+          "parent": null
         },
         {
           "id": "l18.w4",
@@ -2062,7 +1815,7 @@
             16
           ],
           "value": null,
-          "parent": "l18"
+          "parent": null
         },
         {
           "id": "l18.w5",
@@ -2074,20 +1827,6 @@
           "end": [
             17,
             21
-          ],
-          "value": null,
-          "parent": "l18"
-        },
-        {
-          "id": "l19",
-          "rank": "line",
-          "start": [
-            18,
-            0
-          ],
-          "end": [
-            18,
-            33
           ],
           "value": null,
           "parent": null
@@ -2104,7 +1843,7 @@
             2
           ],
           "value": null,
-          "parent": "l19"
+          "parent": null
         },
         {
           "id": "l19.w2",
@@ -2118,7 +1857,7 @@
             14
           ],
           "value": null,
-          "parent": "l19"
+          "parent": null
         },
         {
           "id": "l19.w3",
@@ -2132,7 +1871,7 @@
             19
           ],
           "value": null,
-          "parent": "l19"
+          "parent": null
         },
         {
           "id": "l19.w4",
@@ -2146,7 +1885,7 @@
             25
           ],
           "value": null,
-          "parent": "l19"
+          "parent": null
         },
         {
           "id": "l19.w5",
@@ -2160,7 +1899,7 @@
             28
           ],
           "value": null,
-          "parent": "l19"
+          "parent": null
         },
         {
           "id": "l19.w6",
@@ -2172,20 +1911,6 @@
           "end": [
             18,
             33
-          ],
-          "value": null,
-          "parent": "l19"
-        },
-        {
-          "id": "l20",
-          "rank": "line",
-          "start": [
-            19,
-            0
-          ],
-          "end": [
-            19,
-            28
           ],
           "value": null,
           "parent": null
@@ -2202,7 +1927,7 @@
             4
           ],
           "value": null,
-          "parent": "l20"
+          "parent": null
         },
         {
           "id": "l20.w2",
@@ -2216,7 +1941,7 @@
             15
           ],
           "value": null,
-          "parent": "l20"
+          "parent": null
         },
         {
           "id": "l20.w3",
@@ -2230,7 +1955,7 @@
             18
           ],
           "value": null,
-          "parent": "l20"
+          "parent": null
         },
         {
           "id": "l20.w4",
@@ -2244,7 +1969,7 @@
             23
           ],
           "value": null,
-          "parent": "l20"
+          "parent": null
         },
         {
           "id": "l20.w5",
@@ -2258,7 +1983,7 @@
             28
           ],
           "value": null,
-          "parent": "l20"
+          "parent": null
         }
       ]
     }
@@ -2290,8 +2015,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l1",
-        "word-tokens": "l1"
+        "display": "l1"
       }
     },
     {
@@ -2320,8 +2044,7 @@
       ],
       "text": ", ",
       "innermost": {
-        "display": "l1",
-        "word-tokens": "l1"
+        "display": "l1"
       }
     },
     {
@@ -2350,8 +2073,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l1",
-        "word-tokens": "l1"
+        "display": "l1"
       }
     },
     {
@@ -2380,8 +2102,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l1",
-        "word-tokens": "l1"
+        "display": "l1"
       }
     },
     {
@@ -2410,8 +2131,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l1",
-        "word-tokens": "l1"
+        "display": "l1"
       }
     },
     {
@@ -2469,8 +2189,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l2",
-        "word-tokens": "l2"
+        "display": "l2"
       }
     },
     {
@@ -2499,8 +2218,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l2",
-        "word-tokens": "l2"
+        "display": "l2"
       }
     },
     {
@@ -2529,8 +2247,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l2",
-        "word-tokens": "l2"
+        "display": "l2"
       }
     },
     {
@@ -2559,8 +2276,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l2",
-        "word-tokens": "l2"
+        "display": "l2"
       }
     },
     {
@@ -2589,8 +2305,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l2",
-        "word-tokens": "l2"
+        "display": "l2"
       }
     },
     {
@@ -2648,8 +2363,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l3",
-        "word-tokens": "l3"
+        "display": "l3"
       }
     },
     {
@@ -2678,8 +2392,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l3",
-        "word-tokens": "l3"
+        "display": "l3"
       }
     },
     {
@@ -2708,8 +2421,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l3",
-        "word-tokens": "l3"
+        "display": "l3"
       }
     },
     {
@@ -2738,8 +2450,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l3",
-        "word-tokens": "l3"
+        "display": "l3"
       }
     },
     {
@@ -2768,8 +2479,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l3",
-        "word-tokens": "l3"
+        "display": "l3"
       }
     },
     {
@@ -2798,8 +2508,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l3",
-        "word-tokens": "l3"
+        "display": "l3"
       }
     },
     {
@@ -2843,8 +2552,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l4",
-        "word-tokens": "l4"
+        "display": "l4"
       }
     },
     {
@@ -2873,8 +2581,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l4",
-        "word-tokens": "l4"
+        "display": "l4"
       }
     },
     {
@@ -2903,8 +2610,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l4",
-        "word-tokens": "l4"
+        "display": "l4"
       }
     },
     {
@@ -2933,8 +2639,7 @@
       ],
       "text": ", ",
       "innermost": {
-        "display": "l4",
-        "word-tokens": "l4"
+        "display": "l4"
       }
     },
     {
@@ -2992,8 +2697,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l5",
-        "word-tokens": "l5"
+        "display": "l5"
       }
     },
     {
@@ -3022,8 +2726,7 @@
       ],
       "text": ", ",
       "innermost": {
-        "display": "l5",
-        "word-tokens": "l5"
+        "display": "l5"
       }
     },
     {
@@ -3052,8 +2755,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l5",
-        "word-tokens": "l5"
+        "display": "l5"
       }
     },
     {
@@ -3082,8 +2784,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l5",
-        "word-tokens": "l5"
+        "display": "l5"
       }
     },
     {
@@ -3112,8 +2813,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l5",
-        "word-tokens": "l5"
+        "display": "l5"
       }
     },
     {
@@ -3157,8 +2857,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l6",
-        "word-tokens": "l6"
+        "display": "l6"
       }
     },
     {
@@ -3187,8 +2886,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l6",
-        "word-tokens": "l6"
+        "display": "l6"
       }
     },
     {
@@ -3217,8 +2915,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l6",
-        "word-tokens": "l6"
+        "display": "l6"
       }
     },
     {
@@ -3276,8 +2973,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l7",
-        "word-tokens": "l7"
+        "display": "l7"
       }
     },
     {
@@ -3306,8 +3002,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l7",
-        "word-tokens": "l7"
+        "display": "l7"
       }
     },
     {
@@ -3336,8 +3031,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l7",
-        "word-tokens": "l7"
+        "display": "l7"
       }
     },
     {
@@ -3366,8 +3060,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l7",
-        "word-tokens": "l7"
+        "display": "l7"
       }
     },
     {
@@ -3396,8 +3089,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l7",
-        "word-tokens": "l7"
+        "display": "l7"
       }
     },
     {
@@ -3426,8 +3118,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l7",
-        "word-tokens": "l7"
+        "display": "l7"
       }
     },
     {
@@ -3471,8 +3162,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l8",
-        "word-tokens": "l8"
+        "display": "l8"
       }
     },
     {
@@ -3501,8 +3191,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l8",
-        "word-tokens": "l8"
+        "display": "l8"
       }
     },
     {
@@ -3531,8 +3220,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l8",
-        "word-tokens": "l8"
+        "display": "l8"
       }
     },
     {
@@ -3561,8 +3249,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l8",
-        "word-tokens": "l8"
+        "display": "l8"
       }
     },
     {
@@ -3620,8 +3307,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l9",
-        "word-tokens": "l9"
+        "display": "l9"
       }
     },
     {
@@ -3650,8 +3336,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l9",
-        "word-tokens": "l9"
+        "display": "l9"
       }
     },
     {
@@ -3680,8 +3365,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l9",
-        "word-tokens": "l9"
+        "display": "l9"
       }
     },
     {
@@ -3710,8 +3394,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l9",
-        "word-tokens": "l9"
+        "display": "l9"
       }
     },
     {
@@ -3769,8 +3452,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l10",
-        "word-tokens": "l10"
+        "display": "l10"
       }
     },
     {
@@ -3799,8 +3481,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l10",
-        "word-tokens": "l10"
+        "display": "l10"
       }
     },
     {
@@ -3829,8 +3510,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l10",
-        "word-tokens": "l10"
+        "display": "l10"
       }
     },
     {
@@ -3888,8 +3568,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l11",
-        "word-tokens": "l11"
+        "display": "l11"
       }
     },
     {
@@ -3918,8 +3597,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l11",
-        "word-tokens": "l11"
+        "display": "l11"
       }
     },
     {
@@ -3948,8 +3626,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l11",
-        "word-tokens": "l11"
+        "display": "l11"
       }
     },
     {
@@ -3978,8 +3655,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l11",
-        "word-tokens": "l11"
+        "display": "l11"
       }
     },
     {
@@ -4008,8 +3684,7 @@
       ],
       "text": ", ",
       "innermost": {
-        "display": "l11",
-        "word-tokens": "l11"
+        "display": "l11"
       }
     },
     {
@@ -4038,8 +3713,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l11",
-        "word-tokens": "l11"
+        "display": "l11"
       }
     },
     {
@@ -4097,8 +3771,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l12",
-        "word-tokens": "l12"
+        "display": "l12"
       }
     },
     {
@@ -4127,8 +3800,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l12",
-        "word-tokens": "l12"
+        "display": "l12"
       }
     },
     {
@@ -4157,8 +3829,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l12",
-        "word-tokens": "l12"
+        "display": "l12"
       }
     },
     {
@@ -4187,8 +3858,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l12",
-        "word-tokens": "l12"
+        "display": "l12"
       }
     },
     {
@@ -4246,8 +3916,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l13",
-        "word-tokens": "l13"
+        "display": "l13"
       }
     },
     {
@@ -4276,8 +3945,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l13",
-        "word-tokens": "l13"
+        "display": "l13"
       }
     },
     {
@@ -4306,8 +3974,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l13",
-        "word-tokens": "l13"
+        "display": "l13"
       }
     },
     {
@@ -4336,8 +4003,7 @@
       ],
       "text": ", ",
       "innermost": {
-        "display": "l13",
-        "word-tokens": "l13"
+        "display": "l13"
       }
     },
     {
@@ -4395,8 +4061,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l14",
-        "word-tokens": "l14"
+        "display": "l14"
       }
     },
     {
@@ -4425,8 +4090,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l14",
-        "word-tokens": "l14"
+        "display": "l14"
       }
     },
     {
@@ -4455,8 +4119,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l14",
-        "word-tokens": "l14"
+        "display": "l14"
       }
     },
     {
@@ -4485,8 +4148,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l14",
-        "word-tokens": "l14"
+        "display": "l14"
       }
     },
     {
@@ -4544,8 +4206,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l15",
-        "word-tokens": "l15"
+        "display": "l15"
       }
     },
     {
@@ -4574,8 +4235,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l15",
-        "word-tokens": "l15"
+        "display": "l15"
       }
     },
     {
@@ -4604,8 +4264,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l15",
-        "word-tokens": "l15"
+        "display": "l15"
       }
     },
     {
@@ -4634,8 +4293,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l15",
-        "word-tokens": "l15"
+        "display": "l15"
       }
     },
     {
@@ -4693,8 +4351,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l16",
-        "word-tokens": "l16"
+        "display": "l16"
       }
     },
     {
@@ -4723,8 +4380,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l16",
-        "word-tokens": "l16"
+        "display": "l16"
       }
     },
     {
@@ -4753,8 +4409,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l16",
-        "word-tokens": "l16"
+        "display": "l16"
       }
     },
     {
@@ -4783,8 +4438,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l16",
-        "word-tokens": "l16"
+        "display": "l16"
       }
     },
     {
@@ -4842,8 +4496,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l17",
-        "word-tokens": "l17"
+        "display": "l17"
       }
     },
     {
@@ -4872,8 +4525,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l17",
-        "word-tokens": "l17"
+        "display": "l17"
       }
     },
     {
@@ -4902,8 +4554,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l17",
-        "word-tokens": "l17"
+        "display": "l17"
       }
     },
     {
@@ -4932,8 +4583,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l17",
-        "word-tokens": "l17"
+        "display": "l17"
       }
     },
     {
@@ -4991,8 +4641,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l18",
-        "word-tokens": "l18"
+        "display": "l18"
       }
     },
     {
@@ -5021,8 +4670,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l18",
-        "word-tokens": "l18"
+        "display": "l18"
       }
     },
     {
@@ -5051,8 +4699,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l18",
-        "word-tokens": "l18"
+        "display": "l18"
       }
     },
     {
@@ -5081,8 +4728,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l18",
-        "word-tokens": "l18"
+        "display": "l18"
       }
     },
     {
@@ -5140,8 +4786,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l19",
-        "word-tokens": "l19"
+        "display": "l19"
       }
     },
     {
@@ -5170,8 +4815,7 @@
       ],
       "text": ", ",
       "innermost": {
-        "display": "l19",
-        "word-tokens": "l19"
+        "display": "l19"
       }
     },
     {
@@ -5200,8 +4844,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l19",
-        "word-tokens": "l19"
+        "display": "l19"
       }
     },
     {
@@ -5230,8 +4873,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l19",
-        "word-tokens": "l19"
+        "display": "l19"
       }
     },
     {
@@ -5260,8 +4902,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l19",
-        "word-tokens": "l19"
+        "display": "l19"
       }
     },
     {
@@ -5319,8 +4960,7 @@
       ],
       "text": ", ",
       "innermost": {
-        "display": "l20",
-        "word-tokens": "l20"
+        "display": "l20"
       }
     },
     {
@@ -5349,8 +4989,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l20",
-        "word-tokens": "l20"
+        "display": "l20"
       }
     },
     {
@@ -5379,8 +5018,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l20",
-        "word-tokens": "l20"
+        "display": "l20"
       }
     },
     {
@@ -5409,8 +5047,7 @@
       ],
       "text": " ",
       "innermost": {
-        "display": "l20",
-        "word-tokens": "l20"
+        "display": "l20"
       }
     },
     {
@@ -5446,7 +5083,6 @@
   "annotations": {
     "notes": [
       {
-        "id": "bird-violence-1",
         "targets": [
           {
             "start": [
@@ -5463,7 +5099,6 @@
         "body": "The bird acts like an roving criminal, moving without being witnessed and attacking the worm without a shred of compunction."
       },
       {
-        "id": "bird-violence-2",
         "targets": [
           {
             "start": [
@@ -5490,7 +5125,6 @@
         "body": "The internal near-rhyme of 'fellow' and 'raw' evokes the strange, almost foreign, brutality of the bird.\nTo the poet both worm and bird alike are fellow creatures to be encountered in nature,\nbut the bird's act of necessity cruelly undercuts any kind of convivial pretensions that the poet may project upon them."
       },
       {
-        "id": "bird-convenience-1",
         "targets": [
           {
             "start": [
@@ -5507,7 +5141,6 @@
         "body": "Despite the seemingly brutal act committed by the bird in the first stanza,\nthe poet continues to see the bird in the light of human custom.\nHere, the bird drinks a dew from a 'convenient' Grass."
       },
       {
-        "id": "bird-convenience-2",
         "targets": [
           {
             "start": [
@@ -5524,7 +5157,6 @@
         "body": "The bird so courteously leaves space for another member of the insect-folk to pass - how amiable!"
       },
       {
-        "id": "bird-afraid-1",
         "targets": [
           {
             "start": [
@@ -5541,7 +5173,6 @@
         "body": "The poet uses the movement of the eyes to keenly evoke the sense of unease.\nDickinson's adoption of 'Beads,' inanimate round objects,\nalmost makes the bird's eyes fall out of their sockets from fear."
       },
       {
-        "id": "bird-afraid-2",
         "targets": [
           {
             "start": [
@@ -5558,7 +5189,6 @@
         "body": "The portrayal of the bird as a cautious, paranoid agent culminates with the first sign of the poet's intervention\nwithin the happenings of nature. The poet offers the bird 'a Crumb.' What is the reason for this?\nHas the poet felt the bird's fright within herself?\nIs the crumb really for the bird's benefit or is the offering a soothing measure for the human being's sense of inner fright?"
       },
       {
-        "id": "bird-flies-1",
         "targets": [
           {
             "start": [
@@ -5575,7 +5205,6 @@
         "body": "The bird unrolls his feathers into flight. Has the bird taken the crumb with him? Or has he ultimately been frightened into escape?\nFor the poet that gazes upon the flying bird, she keeps her association, still, of the movements of the bird\nwith that of human action - rowing."
       },
       {
-        "id": "bird-flies-2",
         "targets": [
           {
             "start": [
@@ -5592,7 +5221,6 @@
         "body": "The poet imagines the bird's flight through the traces left by oars moving in water, so light and ephemeral they barely form a seam\nupon the water's silver surface. In a beautiful moment of inversion, as if the eyes of the reader are meant to see the\nsky above reflected on the watery mirror-surface, the bird has metaphorically transformed into a lightsome butterfly.\nIt leaps, plashlessly, as it swims."
       },
       {
-        "id": "poet-projects-1",
         "targets": [
           {
             "start": [
@@ -5639,7 +5267,6 @@
         "body": "In these moments of the poem, the poet anthropomorphises the bird and other creatures around her.\nThe bird is not simply a bird to be observed, but the medium through which the poet can vicariously live\nout both the cruelties and sublimities of nature."
       },
       {
-        "id": "poet-projects-2",
         "targets": [
           {
             "start": [
@@ -5686,7 +5313,6 @@
         "body": "The poet's empathetic projection into the bird's life tilts from one extreme state to\nto another: from a vision of unfettered crime, to listless paranoia, ultimately to a kind of domestic return.\nBy throwing herself into the bird's life, the poet reclaims for herself a vast spectrum of\nof feelings that could not have been disclosed within the limited bounds of domestic husbandry,\nof mere feeding of an animal, the offering of 'a Crumb.'"
       },
       {
-        "id": "poet-achieves-1",
         "targets": [
           {
             "start": [

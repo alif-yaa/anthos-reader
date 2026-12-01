@@ -26,7 +26,7 @@ describe("toMaterial", () => {
   it("does not read loom's annotations, even one whose target breaks loom's rule for spans", () => {
     const complex = makeTextualComplex(stanzas, {
       annotations: [
-        { targets: [{ start: [0, 28], end: [1, 2] }], body: "Starts at a line's end." },
+        { targets: [{ start: [0, 28], end: [1, 2] }], tags: [], body: "Starts at a line's end." },
       ],
     })
     expect(Object.keys(toMaterial(complex))).toEqual(["substrate", "words", "fingerprint", "poem"])

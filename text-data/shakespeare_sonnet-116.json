@@ -1,7 +1,7 @@
 {
   "format": "loom-textual-complex",
-  "format_version": 1,
-  "name": "vendler-1997",
+  "format_version": 2,
+  "name": "sonnet-116",
   "metadata": {
     "title": "Sonnet 116",
     "author": "William Shakespeare",
@@ -9,62 +9,67 @@
       "tags": []
     }
   },
-  "lines": [
+  "passages": [
     {
-      "id": "l1",
-      "text": "Let me not to the marriage of true minds"
-    },
-    {
-      "id": "l2",
-      "text": "Admit impediments; love is not love"
-    },
-    {
-      "id": "l3",
-      "text": "Which alters when it alteration finds,"
-    },
-    {
-      "id": "l4",
-      "text": "Or bends with the remover to remove."
-    },
-    {
-      "id": "l5",
-      "text": "O no, it is an ever-fixèd mark"
-    },
-    {
-      "id": "l6",
-      "text": "That looks on tempests and is never shaken;"
-    },
-    {
-      "id": "l7",
-      "text": "It is the star to every wand'ring bark,"
-    },
-    {
-      "id": "l8",
-      "text": "Whose worth's unknown, although his heighth be taken."
-    },
-    {
-      "id": "l9",
-      "text": "Love's not Time's fool, though rosy lips and cheeks"
-    },
-    {
-      "id": "l10",
-      "text": "Within his bending sickle's compass come;"
-    },
-    {
-      "id": "l11",
-      "text": "Love alters not with his brief hours and weeks,"
-    },
-    {
-      "id": "l12",
-      "text": "But bears it out even to the edge of doom."
-    },
-    {
-      "id": "l13",
-      "text": "If this be error and upon me proved,"
-    },
-    {
-      "id": "l14",
-      "text": "I never writ, nor no man ever loved."
+      "id": "vp",
+      "blocks": [
+        {
+          "id": "l1",
+          "text": "Let me not to the marriage of true minds"
+        },
+        {
+          "id": "l2",
+          "text": "Admit impediments; love is not love"
+        },
+        {
+          "id": "l3",
+          "text": "Which alters when it alteration finds,"
+        },
+        {
+          "id": "l4",
+          "text": "Or bends with the remover to remove."
+        },
+        {
+          "id": "l5",
+          "text": "O no, it is an ever-fixèd mark"
+        },
+        {
+          "id": "l6",
+          "text": "That looks on tempests and is never shaken;"
+        },
+        {
+          "id": "l7",
+          "text": "It is the star to every wand'ring bark,"
+        },
+        {
+          "id": "l8",
+          "text": "Whose worth's unknown, although his heighth be taken."
+        },
+        {
+          "id": "l9",
+          "text": "Love's not Time's fool, though rosy lips and cheeks"
+        },
+        {
+          "id": "l10",
+          "text": "Within his bending sickle's compass come;"
+        },
+        {
+          "id": "l11",
+          "text": "Love alters not with his brief hours and weeks,"
+        },
+        {
+          "id": "l12",
+          "text": "But bears it out even to the edge of doom."
+        },
+        {
+          "id": "l13",
+          "text": "If this be error and upon me proved,"
+        },
+        {
+          "id": "l14",
+          "text": "I never writ, nor no man ever loved."
+        }
+      ]
     }
   ],
   "schemata": {
@@ -72,8 +77,8 @@
       "kind": "display",
       "units": [
         {
-          "id": "poem",
-          "rank": "poem",
+          "id": "vp",
+          "rank": "verse-passage",
           "start": [
             0,
             0
@@ -97,7 +102,7 @@
             36
           ],
           "value": null,
-          "parent": "poem"
+          "parent": "vp"
         },
         {
           "id": "l1",
@@ -301,20 +306,6 @@
       "kind": "word-tokens",
       "units": [
         {
-          "id": "l1",
-          "rank": "line",
-          "start": [
-            0,
-            0
-          ],
-          "end": [
-            0,
-            40
-          ],
-          "value": null,
-          "parent": null
-        },
-        {
           "id": "l1.w1",
           "rank": "word",
           "start": [
@@ -326,7 +317,7 @@
             3
           ],
           "value": null,
-          "parent": "l1"
+          "parent": null
         },
         {
           "id": "l1.w2",
@@ -340,7 +331,7 @@
             6
           ],
           "value": null,
-          "parent": "l1"
+          "parent": null
         },
         {
           "id": "l1.w3",
@@ -354,7 +345,7 @@
             10
           ],
           "value": null,
-          "parent": "l1"
+          "parent": null
         },
         {
           "id": "l1.w4",
@@ -368,7 +359,7 @@
             13
           ],
           "value": null,
-          "parent": "l1"
+          "parent": null
         },
         {
           "id": "l1.w5",
@@ -382,7 +373,7 @@
             17
           ],
           "value": null,
-          "parent": "l1"
+          "parent": null
         },
         {
           "id": "l1.w6",
@@ -396,7 +387,7 @@
             26
           ],
           "value": null,
-          "parent": "l1"
+          "parent": null
         },
         {
           "id": "l1.w7",
@@ -410,7 +401,7 @@
             29
           ],
           "value": null,
-          "parent": "l1"
+          "parent": null
         },
         {
           "id": "l1.w8",
@@ -424,7 +415,7 @@
             34
           ],
           "value": null,
-          "parent": "l1"
+          "parent": null
         },
         {
           "id": "l1.w9",
@@ -436,20 +427,6 @@
           "end": [
             0,
             40
-          ],
-          "value": null,
-          "parent": "l1"
-        },
-        {
-          "id": "l2",
-          "rank": "line",
-          "start": [
-            1,
-            0
-          ],
-          "end": [
-            1,
-            35
           ],
           "value": null,
           "parent": null
@@ -466,7 +443,7 @@
             5
           ],
           "value": null,
-          "parent": "l2"
+          "parent": null
         },
         {
           "id": "l2.w2",
@@ -480,7 +457,7 @@
             17
           ],
           "value": null,
-          "parent": "l2"
+          "parent": null
         },
         {
           "id": "l2.w3",
@@ -494,7 +471,7 @@
             23
           ],
           "value": null,
-          "parent": "l2"
+          "parent": null
         },
         {
           "id": "l2.w4",
@@ -508,7 +485,7 @@
             26
           ],
           "value": null,
-          "parent": "l2"
+          "parent": null
         },
         {
           "id": "l2.w5",
@@ -522,7 +499,7 @@
             30
           ],
           "value": null,
-          "parent": "l2"
+          "parent": null
         },
         {
           "id": "l2.w6",
@@ -534,20 +511,6 @@
           "end": [
             1,
             35
-          ],
-          "value": null,
-          "parent": "l2"
-        },
-        {
-          "id": "l3",
-          "rank": "line",
-          "start": [
-            2,
-            0
-          ],
-          "end": [
-            2,
-            37
           ],
           "value": null,
           "parent": null
@@ -564,7 +527,7 @@
             5
           ],
           "value": null,
-          "parent": "l3"
+          "parent": null
         },
         {
           "id": "l3.w2",
@@ -578,7 +541,7 @@
             12
           ],
           "value": null,
-          "parent": "l3"
+          "parent": null
         },
         {
           "id": "l3.w3",
@@ -592,7 +555,7 @@
             17
           ],
           "value": null,
-          "parent": "l3"
+          "parent": null
         },
         {
           "id": "l3.w4",
@@ -606,7 +569,7 @@
             20
           ],
           "value": null,
-          "parent": "l3"
+          "parent": null
         },
         {
           "id": "l3.w5",
@@ -620,7 +583,7 @@
             31
           ],
           "value": null,
-          "parent": "l3"
+          "parent": null
         },
         {
           "id": "l3.w6",
@@ -632,20 +595,6 @@
           "end": [
             2,
             37
-          ],
-          "value": null,
-          "parent": "l3"
-        },
-        {
-          "id": "l4",
-          "rank": "line",
-          "start": [
-            3,
-            0
-          ],
-          "end": [
-            3,
-            35
           ],
           "value": null,
           "parent": null
@@ -662,7 +611,7 @@
             2
           ],
           "value": null,
-          "parent": "l4"
+          "parent": null
         },
         {
           "id": "l4.w2",
@@ -676,7 +625,7 @@
             8
           ],
           "value": null,
-          "parent": "l4"
+          "parent": null
         },
         {
           "id": "l4.w3",
@@ -690,7 +639,7 @@
             13
           ],
           "value": null,
-          "parent": "l4"
+          "parent": null
         },
         {
           "id": "l4.w4",
@@ -704,7 +653,7 @@
             17
           ],
           "value": null,
-          "parent": "l4"
+          "parent": null
         },
         {
           "id": "l4.w5",
@@ -718,7 +667,7 @@
             25
           ],
           "value": null,
-          "parent": "l4"
+          "parent": null
         },
         {
           "id": "l4.w6",
@@ -732,7 +681,7 @@
             28
           ],
           "value": null,
-          "parent": "l4"
+          "parent": null
         },
         {
           "id": "l4.w7",
@@ -744,20 +693,6 @@
           "end": [
             3,
             35
-          ],
-          "value": null,
-          "parent": "l4"
-        },
-        {
-          "id": "l5",
-          "rank": "line",
-          "start": [
-            4,
-            0
-          ],
-          "end": [
-            4,
-            30
           ],
           "value": null,
           "parent": null
@@ -774,7 +709,7 @@
             1
           ],
           "value": null,
-          "parent": "l5"
+          "parent": null
         },
         {
           "id": "l5.w2",
@@ -788,7 +723,7 @@
             4
           ],
           "value": null,
-          "parent": "l5"
+          "parent": null
         },
         {
           "id": "l5.w3",
@@ -802,7 +737,7 @@
             8
           ],
           "value": null,
-          "parent": "l5"
+          "parent": null
         },
         {
           "id": "l5.w4",
@@ -816,7 +751,7 @@
             11
           ],
           "value": null,
-          "parent": "l5"
+          "parent": null
         },
         {
           "id": "l5.w5",
@@ -830,7 +765,7 @@
             14
           ],
           "value": null,
-          "parent": "l5"
+          "parent": null
         },
         {
           "id": "l5.w6",
@@ -844,7 +779,7 @@
             19
           ],
           "value": null,
-          "parent": "l5"
+          "parent": null
         },
         {
           "id": "l5.w7",
@@ -858,7 +793,7 @@
             25
           ],
           "value": null,
-          "parent": "l5"
+          "parent": null
         },
         {
           "id": "l5.w8",
@@ -870,20 +805,6 @@
           "end": [
             4,
             30
-          ],
-          "value": null,
-          "parent": "l5"
-        },
-        {
-          "id": "l6",
-          "rank": "line",
-          "start": [
-            5,
-            0
-          ],
-          "end": [
-            5,
-            42
           ],
           "value": null,
           "parent": null
@@ -900,7 +821,7 @@
             4
           ],
           "value": null,
-          "parent": "l6"
+          "parent": null
         },
         {
           "id": "l6.w2",
@@ -914,7 +835,7 @@
             10
           ],
           "value": null,
-          "parent": "l6"
+          "parent": null
         },
         {
           "id": "l6.w3",
@@ -928,7 +849,7 @@
             13
           ],
           "value": null,
-          "parent": "l6"
+          "parent": null
         },
         {
           "id": "l6.w4",
@@ -942,7 +863,7 @@
             22
           ],
           "value": null,
-          "parent": "l6"
+          "parent": null
         },
         {
           "id": "l6.w5",
@@ -956,7 +877,7 @@
             26
           ],
           "value": null,
-          "parent": "l6"
+          "parent": null
         },
         {
           "id": "l6.w6",
@@ -970,7 +891,7 @@
             29
           ],
           "value": null,
-          "parent": "l6"
+          "parent": null
         },
         {
           "id": "l6.w7",
@@ -984,7 +905,7 @@
             35
           ],
           "value": null,
-          "parent": "l6"
+          "parent": null
         },
         {
           "id": "l6.w8",
@@ -996,20 +917,6 @@
           "end": [
             5,
             42
-          ],
-          "value": null,
-          "parent": "l6"
-        },
-        {
-          "id": "l7",
-          "rank": "line",
-          "start": [
-            6,
-            0
-          ],
-          "end": [
-            6,
-            38
           ],
           "value": null,
           "parent": null
@@ -1026,7 +933,7 @@
             2
           ],
           "value": null,
-          "parent": "l7"
+          "parent": null
         },
         {
           "id": "l7.w2",
@@ -1040,7 +947,7 @@
             5
           ],
           "value": null,
-          "parent": "l7"
+          "parent": null
         },
         {
           "id": "l7.w3",
@@ -1054,7 +961,7 @@
             9
           ],
           "value": null,
-          "parent": "l7"
+          "parent": null
         },
         {
           "id": "l7.w4",
@@ -1068,7 +975,7 @@
             14
           ],
           "value": null,
-          "parent": "l7"
+          "parent": null
         },
         {
           "id": "l7.w5",
@@ -1082,7 +989,7 @@
             17
           ],
           "value": null,
-          "parent": "l7"
+          "parent": null
         },
         {
           "id": "l7.w6",
@@ -1096,7 +1003,7 @@
             23
           ],
           "value": null,
-          "parent": "l7"
+          "parent": null
         },
         {
           "id": "l7.w7",
@@ -1110,7 +1017,7 @@
             33
           ],
           "value": null,
-          "parent": "l7"
+          "parent": null
         },
         {
           "id": "l7.w8",
@@ -1122,20 +1029,6 @@
           "end": [
             6,
             38
-          ],
-          "value": null,
-          "parent": "l7"
-        },
-        {
-          "id": "l8",
-          "rank": "line",
-          "start": [
-            7,
-            0
-          ],
-          "end": [
-            7,
-            52
           ],
           "value": null,
           "parent": null
@@ -1152,7 +1045,7 @@
             5
           ],
           "value": null,
-          "parent": "l8"
+          "parent": null
         },
         {
           "id": "l8.w2",
@@ -1166,7 +1059,7 @@
             13
           ],
           "value": null,
-          "parent": "l8"
+          "parent": null
         },
         {
           "id": "l8.w3",
@@ -1180,7 +1073,7 @@
             21
           ],
           "value": null,
-          "parent": "l8"
+          "parent": null
         },
         {
           "id": "l8.w4",
@@ -1194,7 +1087,7 @@
             31
           ],
           "value": null,
-          "parent": "l8"
+          "parent": null
         },
         {
           "id": "l8.w5",
@@ -1208,7 +1101,7 @@
             35
           ],
           "value": null,
-          "parent": "l8"
+          "parent": null
         },
         {
           "id": "l8.w6",
@@ -1222,7 +1115,7 @@
             43
           ],
           "value": null,
-          "parent": "l8"
+          "parent": null
         },
         {
           "id": "l8.w7",
@@ -1236,7 +1129,7 @@
             46
           ],
           "value": null,
-          "parent": "l8"
+          "parent": null
         },
         {
           "id": "l8.w8",
@@ -1248,20 +1141,6 @@
           "end": [
             7,
             52
-          ],
-          "value": null,
-          "parent": "l8"
-        },
-        {
-          "id": "l9",
-          "rank": "line",
-          "start": [
-            8,
-            0
-          ],
-          "end": [
-            8,
-            51
           ],
           "value": null,
           "parent": null
@@ -1278,7 +1157,7 @@
             6
           ],
           "value": null,
-          "parent": "l9"
+          "parent": null
         },
         {
           "id": "l9.w2",
@@ -1292,7 +1171,7 @@
             10
           ],
           "value": null,
-          "parent": "l9"
+          "parent": null
         },
         {
           "id": "l9.w3",
@@ -1306,7 +1185,7 @@
             17
           ],
           "value": null,
-          "parent": "l9"
+          "parent": null
         },
         {
           "id": "l9.w4",
@@ -1320,7 +1199,7 @@
             22
           ],
           "value": null,
-          "parent": "l9"
+          "parent": null
         },
         {
           "id": "l9.w5",
@@ -1334,7 +1213,7 @@
             30
           ],
           "value": null,
-          "parent": "l9"
+          "parent": null
         },
         {
           "id": "l9.w6",
@@ -1348,7 +1227,7 @@
             35
           ],
           "value": null,
-          "parent": "l9"
+          "parent": null
         },
         {
           "id": "l9.w7",
@@ -1362,7 +1241,7 @@
             40
           ],
           "value": null,
-          "parent": "l9"
+          "parent": null
         },
         {
           "id": "l9.w8",
@@ -1376,7 +1255,7 @@
             44
           ],
           "value": null,
-          "parent": "l9"
+          "parent": null
         },
         {
           "id": "l9.w9",
@@ -1388,20 +1267,6 @@
           "end": [
             8,
             51
-          ],
-          "value": null,
-          "parent": "l9"
-        },
-        {
-          "id": "l10",
-          "rank": "line",
-          "start": [
-            9,
-            0
-          ],
-          "end": [
-            9,
-            40
           ],
           "value": null,
           "parent": null
@@ -1418,7 +1283,7 @@
             6
           ],
           "value": null,
-          "parent": "l10"
+          "parent": null
         },
         {
           "id": "l10.w2",
@@ -1432,7 +1297,7 @@
             10
           ],
           "value": null,
-          "parent": "l10"
+          "parent": null
         },
         {
           "id": "l10.w3",
@@ -1446,7 +1311,7 @@
             18
           ],
           "value": null,
-          "parent": "l10"
+          "parent": null
         },
         {
           "id": "l10.w4",
@@ -1460,7 +1325,7 @@
             27
           ],
           "value": null,
-          "parent": "l10"
+          "parent": null
         },
         {
           "id": "l10.w5",
@@ -1474,7 +1339,7 @@
             35
           ],
           "value": null,
-          "parent": "l10"
+          "parent": null
         },
         {
           "id": "l10.w6",
@@ -1486,20 +1351,6 @@
           "end": [
             9,
             40
-          ],
-          "value": null,
-          "parent": "l10"
-        },
-        {
-          "id": "l11",
-          "rank": "line",
-          "start": [
-            10,
-            0
-          ],
-          "end": [
-            10,
-            46
           ],
           "value": null,
           "parent": null
@@ -1516,7 +1367,7 @@
             4
           ],
           "value": null,
-          "parent": "l11"
+          "parent": null
         },
         {
           "id": "l11.w2",
@@ -1530,7 +1381,7 @@
             11
           ],
           "value": null,
-          "parent": "l11"
+          "parent": null
         },
         {
           "id": "l11.w3",
@@ -1544,7 +1395,7 @@
             15
           ],
           "value": null,
-          "parent": "l11"
+          "parent": null
         },
         {
           "id": "l11.w4",
@@ -1558,7 +1409,7 @@
             20
           ],
           "value": null,
-          "parent": "l11"
+          "parent": null
         },
         {
           "id": "l11.w5",
@@ -1572,7 +1423,7 @@
             24
           ],
           "value": null,
-          "parent": "l11"
+          "parent": null
         },
         {
           "id": "l11.w6",
@@ -1586,7 +1437,7 @@
             30
           ],
           "value": null,
-          "parent": "l11"
+          "parent": null
         },
         {
           "id": "l11.w7",
@@ -1600,7 +1451,7 @@
             36
           ],
           "value": null,
-          "parent": "l11"
+          "parent": null
         },
         {
           "id": "l11.w8",
@@ -1614,7 +1465,7 @@
             40
           ],
           "value": null,
-          "parent": "l11"
+          "parent": null
         },
         {
           "id": "l11.w9",
@@ -1626,20 +1477,6 @@
           "end": [
             10,
             46
-          ],
-          "value": null,
-          "parent": "l11"
-        },
-        {
-          "id": "l12",
-          "rank": "line",
-          "start": [
-            11,
-            0
-          ],
-          "end": [
-            11,
-            41
           ],
           "value": null,
           "parent": null
@@ -1656,7 +1493,7 @@
             3
           ],
           "value": null,
-          "parent": "l12"
+          "parent": null
         },
         {
           "id": "l12.w2",
@@ -1670,7 +1507,7 @@
             9
           ],
           "value": null,
-          "parent": "l12"
+          "parent": null
         },
         {
           "id": "l12.w3",
@@ -1684,7 +1521,7 @@
             12
           ],
           "value": null,
-          "parent": "l12"
+          "parent": null
         },
         {
           "id": "l12.w4",
@@ -1698,7 +1535,7 @@
             16
           ],
           "value": null,
-          "parent": "l12"
+          "parent": null
         },
         {
           "id": "l12.w5",
@@ -1712,7 +1549,7 @@
             21
           ],
           "value": null,
-          "parent": "l12"
+          "parent": null
         },
         {
           "id": "l12.w6",
@@ -1726,7 +1563,7 @@
             24
           ],
           "value": null,
-          "parent": "l12"
+          "parent": null
         },
         {
           "id": "l12.w7",
@@ -1740,7 +1577,7 @@
             28
           ],
           "value": null,
-          "parent": "l12"
+          "parent": null
         },
         {
           "id": "l12.w8",
@@ -1754,7 +1591,7 @@
             33
           ],
           "value": null,
-          "parent": "l12"
+          "parent": null
         },
         {
           "id": "l12.w9",
@@ -1768,7 +1605,7 @@
             36
           ],
           "value": null,
-          "parent": "l12"
+          "parent": null
         },
         {
           "id": "l12.w10",
@@ -1780,20 +1617,6 @@
           "end": [
             11,
             41
-          ],
-          "value": null,
-          "parent": "l12"
-        },
-        {
-          "id": "l13",
-          "rank": "line",
-          "start": [
-            12,
-            0
-          ],
-          "end": [
-            12,
-            35
           ],
           "value": null,
           "parent": null
@@ -1810,7 +1633,7 @@
             2
           ],
           "value": null,
-          "parent": "l13"
+          "parent": null
         },
         {
           "id": "l13.w2",
@@ -1824,7 +1647,7 @@
             7
           ],
           "value": null,
-          "parent": "l13"
+          "parent": null
         },
         {
           "id": "l13.w3",
@@ -1838,7 +1661,7 @@
             10
           ],
           "value": null,
-          "parent": "l13"
+          "parent": null
         },
         {
           "id": "l13.w4",
@@ -1852,7 +1675,7 @@
             16
           ],
           "value": null,
-          "parent": "l13"
+          "parent": null
         },
         {
           "id": "l13.w5",
@@ -1866,7 +1689,7 @@
             20
           ],
           "value": null,
-          "parent": "l13"
+          "parent": null
         },
         {
           "id": "l13.w6",
@@ -1880,7 +1703,7 @@
             25
           ],
           "value": null,
-          "parent": "l13"
+          "parent": null
         },
         {
           "id": "l13.w7",
@@ -1894,7 +1717,7 @@
             28
           ],
           "value": null,
-          "parent": "l13"
+          "parent": null
         },
         {
           "id": "l13.w8",
@@ -1905,20 +1728,6 @@
           ],
           "end": [
             12,
-            35
-          ],
-          "value": null,
-          "parent": "l13"
-        },
-        {
-          "id": "l14",
-          "rank": "line",
-          "start": [
-            13,
-            0
-          ],
-          "end": [
-            13,
             35
           ],
           "value": null,
@@ -1936,7 +1745,7 @@
             1
           ],
           "value": null,
-          "parent": "l14"
+          "parent": null
         },
         {
           "id": "l14.w2",
@@ -1950,7 +1759,7 @@
             7
           ],
           "value": null,
-          "parent": "l14"
+          "parent": null
         },
         {
           "id": "l14.w3",
@@ -1964,7 +1773,7 @@
             12
           ],
           "value": null,
-          "parent": "l14"
+          "parent": null
         },
         {
           "id": "l14.w4",
@@ -1978,7 +1787,7 @@
             17
           ],
           "value": null,
-          "parent": "l14"
+          "parent": null
         },
         {
           "id": "l14.w5",
@@ -1992,7 +1801,7 @@
             20
           ],
           "value": null,
-          "parent": "l14"
+          "parent": null
         },
         {
           "id": "l14.w6",
@@ -2006,7 +1815,7 @@
             24
           ],
           "value": null,
-          "parent": "l14"
+          "parent": null
         },
         {
           "id": "l14.w7",
@@ -2020,7 +1829,7 @@
             29
           ],
           "value": null,
-          "parent": "l14"
+          "parent": null
         },
         {
           "id": "l14.w8",
@@ -2034,7 +1843,7 @@
             35
           ],
           "value": null,
-          "parent": "l14"
+          "parent": null
         }
       ]
     },
@@ -5251,7 +5060,6 @@
       "text": " ",
       "innermost": {
         "display": "l1",
-        "word-tokens": "l1",
         "accentual-metre": "v1.f1"
       }
     },
@@ -5283,7 +5091,6 @@
       "text": " ",
       "innermost": {
         "display": "l1",
-        "word-tokens": "l1",
         "accentual-metre": "v1"
       }
     },
@@ -5315,7 +5122,6 @@
       "text": " ",
       "innermost": {
         "display": "l1",
-        "word-tokens": "l1",
         "accentual-metre": "v1.f2"
       }
     },
@@ -5347,7 +5153,6 @@
       "text": " ",
       "innermost": {
         "display": "l1",
-        "word-tokens": "l1",
         "accentual-metre": "v1"
       }
     },
@@ -5379,7 +5184,6 @@
       "text": " ",
       "innermost": {
         "display": "l1",
-        "word-tokens": "l1",
         "accentual-metre": "v1.f3"
       }
     },
@@ -5427,7 +5231,6 @@
       "text": " ",
       "innermost": {
         "display": "l1",
-        "word-tokens": "l1",
         "accentual-metre": "v1.f4"
       }
     },
@@ -5459,7 +5262,6 @@
       "text": " ",
       "innermost": {
         "display": "l1",
-        "word-tokens": "l1",
         "accentual-metre": "v1"
       }
     },
@@ -5491,7 +5293,6 @@
       "text": " ",
       "innermost": {
         "display": "l1",
-        "word-tokens": "l1",
         "accentual-metre": "v1.f5"
       }
     },
@@ -5555,7 +5356,6 @@
       "text": " ",
       "innermost": {
         "display": "l2",
-        "word-tokens": "l2",
         "accentual-metre": "v2"
       }
     },
@@ -5635,7 +5435,6 @@
       "text": "; ",
       "innermost": {
         "display": "l2",
-        "word-tokens": "l2",
         "accentual-metre": "v2"
       }
     },
@@ -5667,7 +5466,6 @@
       "text": " ",
       "innermost": {
         "display": "l2",
-        "word-tokens": "l2",
         "accentual-metre": "v2.f4"
       }
     },
@@ -5699,7 +5497,6 @@
       "text": " ",
       "innermost": {
         "display": "l2",
-        "word-tokens": "l2",
         "accentual-metre": "v2"
       }
     },
@@ -5731,7 +5528,6 @@
       "text": " ",
       "innermost": {
         "display": "l2",
-        "word-tokens": "l2",
         "accentual-metre": "v2.f5"
       }
     },
@@ -5779,7 +5575,6 @@
       "text": " ",
       "innermost": {
         "display": "l3",
-        "word-tokens": "l3",
         "accentual-metre": "v3.f1"
       }
     },
@@ -5827,7 +5622,6 @@
       "text": " ",
       "innermost": {
         "display": "l3",
-        "word-tokens": "l3",
         "accentual-metre": "v3.f2"
       }
     },
@@ -5859,7 +5653,6 @@
       "text": " ",
       "innermost": {
         "display": "l3",
-        "word-tokens": "l3",
         "accentual-metre": "v3"
       }
     },
@@ -5891,7 +5684,6 @@
       "text": " ",
       "innermost": {
         "display": "l3",
-        "word-tokens": "l3",
         "accentual-metre": "v3.f3"
       }
     },
@@ -5971,7 +5763,6 @@
       "text": " ",
       "innermost": {
         "display": "l3",
-        "word-tokens": "l3",
         "accentual-metre": "v3.f5"
       }
     },
@@ -6033,7 +5824,6 @@
       "text": " ",
       "innermost": {
         "display": "l4",
-        "word-tokens": "l4",
         "accentual-metre": "v4.f1"
       }
     },
@@ -6065,7 +5855,6 @@
       "text": " ",
       "innermost": {
         "display": "l4",
-        "word-tokens": "l4",
         "accentual-metre": "v4"
       }
     },
@@ -6097,7 +5886,6 @@
       "text": " ",
       "innermost": {
         "display": "l4",
-        "word-tokens": "l4",
         "accentual-metre": "v4.f2"
       }
     },
@@ -6129,7 +5917,6 @@
       "text": " ",
       "innermost": {
         "display": "l4",
-        "word-tokens": "l4",
         "accentual-metre": "v4"
       }
     },
@@ -6193,7 +5980,6 @@
       "text": " ",
       "innermost": {
         "display": "l4",
-        "word-tokens": "l4",
         "accentual-metre": "v4.f4"
       }
     },
@@ -6225,7 +6011,6 @@
       "text": " ",
       "innermost": {
         "display": "l4",
-        "word-tokens": "l4",
         "accentual-metre": "v4"
       }
     },
@@ -6303,7 +6088,6 @@
       "text": " ",
       "innermost": {
         "display": "l5",
-        "word-tokens": "l5",
         "accentual-metre": "v5.f1"
       }
     },
@@ -6335,7 +6119,6 @@
       "text": ", ",
       "innermost": {
         "display": "l5",
-        "word-tokens": "l5",
         "accentual-metre": "v5"
       }
     },
@@ -6367,7 +6150,6 @@
       "text": " ",
       "innermost": {
         "display": "l5",
-        "word-tokens": "l5",
         "accentual-metre": "v5.f2"
       }
     },
@@ -6399,7 +6181,6 @@
       "text": " ",
       "innermost": {
         "display": "l5",
-        "word-tokens": "l5",
         "accentual-metre": "v5"
       }
     },
@@ -6431,7 +6212,6 @@
       "text": " ",
       "innermost": {
         "display": "l5",
-        "word-tokens": "l5",
         "accentual-metre": "v5.f3"
       }
     },
@@ -6479,7 +6259,6 @@
       "text": "-",
       "innermost": {
         "display": "l5",
-        "word-tokens": "l5",
         "accentual-metre": "v5.f4"
       }
     },
@@ -6527,7 +6306,6 @@
       "text": " ",
       "innermost": {
         "display": "l5",
-        "word-tokens": "l5",
         "accentual-metre": "v5.f5"
       }
     },
@@ -6575,7 +6353,6 @@
       "text": " ",
       "innermost": {
         "display": "l6",
-        "word-tokens": "l6",
         "accentual-metre": "v6.f1"
       }
     },
@@ -6607,7 +6384,6 @@
       "text": " ",
       "innermost": {
         "display": "l6",
-        "word-tokens": "l6",
         "accentual-metre": "v6"
       }
     },
@@ -6639,7 +6415,6 @@
       "text": " ",
       "innermost": {
         "display": "l6",
-        "word-tokens": "l6",
         "accentual-metre": "v6.f2"
       }
     },
@@ -6687,7 +6462,6 @@
       "text": " ",
       "innermost": {
         "display": "l6",
-        "word-tokens": "l6",
         "accentual-metre": "v6.f3"
       }
     },
@@ -6719,7 +6493,6 @@
       "text": " ",
       "innermost": {
         "display": "l6",
-        "word-tokens": "l6",
         "accentual-metre": "v6"
       }
     },
@@ -6751,7 +6524,6 @@
       "text": " ",
       "innermost": {
         "display": "l6",
-        "word-tokens": "l6",
         "accentual-metre": "v6.f4"
       }
     },
@@ -6799,7 +6571,6 @@
       "text": " ",
       "innermost": {
         "display": "l6",
-        "word-tokens": "l6",
         "accentual-metre": "v6.f5"
       }
     },
@@ -6877,7 +6648,6 @@
       "text": " ",
       "innermost": {
         "display": "l7",
-        "word-tokens": "l7",
         "accentual-metre": "v7.f1"
       }
     },
@@ -6909,7 +6679,6 @@
       "text": " ",
       "innermost": {
         "display": "l7",
-        "word-tokens": "l7",
         "accentual-metre": "v7"
       }
     },
@@ -6941,7 +6710,6 @@
       "text": " ",
       "innermost": {
         "display": "l7",
-        "word-tokens": "l7",
         "accentual-metre": "v7.f2"
       }
     },
@@ -6973,7 +6741,6 @@
       "text": " ",
       "innermost": {
         "display": "l7",
-        "word-tokens": "l7",
         "accentual-metre": "v7"
       }
     },
@@ -7005,7 +6772,6 @@
       "text": " ",
       "innermost": {
         "display": "l7",
-        "word-tokens": "l7",
         "accentual-metre": "v7.f3"
       }
     },
@@ -7053,7 +6819,6 @@
       "text": " ",
       "innermost": {
         "display": "l7",
-        "word-tokens": "l7",
         "accentual-metre": "v7.f4"
       }
     },
@@ -7117,7 +6882,6 @@
       "text": " ",
       "innermost": {
         "display": "l7",
-        "word-tokens": "l7",
         "accentual-metre": "v7.f5"
       }
     },
@@ -7179,7 +6943,6 @@
       "text": " ",
       "innermost": {
         "display": "l8",
-        "word-tokens": "l8",
         "accentual-metre": "v8.f1"
       }
     },
@@ -7211,7 +6974,6 @@
       "text": " ",
       "innermost": {
         "display": "l8",
-        "word-tokens": "l8",
         "accentual-metre": "v8"
       }
     },
@@ -7259,7 +7021,6 @@
       "text": ", ",
       "innermost": {
         "display": "l8",
-        "word-tokens": "l8",
         "accentual-metre": "v8"
       }
     },
@@ -7307,7 +7068,6 @@
       "text": " ",
       "innermost": {
         "display": "l8",
-        "word-tokens": "l8",
         "accentual-metre": "v8"
       }
     },
@@ -7339,7 +7099,6 @@
       "text": " ",
       "innermost": {
         "display": "l8",
-        "word-tokens": "l8",
         "accentual-metre": "v8.f4"
       }
     },
@@ -7371,7 +7130,6 @@
       "text": " ",
       "innermost": {
         "display": "l8",
-        "word-tokens": "l8",
         "accentual-metre": "v8"
       }
     },
@@ -7403,7 +7161,6 @@
       "text": " ",
       "innermost": {
         "display": "l8",
-        "word-tokens": "l8",
         "accentual-metre": "v8.f5"
       }
     },
@@ -7481,7 +7238,6 @@
       "text": " ",
       "innermost": {
         "display": "l9",
-        "word-tokens": "l9",
         "accentual-metre": "v9.f1"
       }
     },
@@ -7513,7 +7269,6 @@
       "text": " ",
       "innermost": {
         "display": "l9",
-        "word-tokens": "l9",
         "accentual-metre": "v9"
       }
     },
@@ -7545,7 +7300,6 @@
       "text": " ",
       "innermost": {
         "display": "l9",
-        "word-tokens": "l9",
         "accentual-metre": "v9.f2"
       }
     },
@@ -7577,7 +7331,6 @@
       "text": ", ",
       "innermost": {
         "display": "l9",
-        "word-tokens": "l9",
         "accentual-metre": "v9"
       }
     },
@@ -7609,7 +7362,6 @@
       "text": " ",
       "innermost": {
         "display": "l9",
-        "word-tokens": "l9",
         "accentual-metre": "v9.f3"
       }
     },
@@ -7657,7 +7409,6 @@
       "text": " ",
       "innermost": {
         "display": "l9",
-        "word-tokens": "l9",
         "accentual-metre": "v9.f4"
       }
     },
@@ -7689,7 +7440,6 @@
       "text": " ",
       "innermost": {
         "display": "l9",
-        "word-tokens": "l9",
         "accentual-metre": "v9"
       }
     },
@@ -7721,7 +7471,6 @@
       "text": " ",
       "innermost": {
         "display": "l9",
-        "word-tokens": "l9",
         "accentual-metre": "v9.f5"
       }
     },
@@ -7785,7 +7534,6 @@
       "text": " ",
       "innermost": {
         "display": "l10",
-        "word-tokens": "l10",
         "accentual-metre": "v10"
       }
     },
@@ -7817,7 +7565,6 @@
       "text": " ",
       "innermost": {
         "display": "l10",
-        "word-tokens": "l10",
         "accentual-metre": "v10.f2"
       }
     },
@@ -7865,7 +7612,6 @@
       "text": " ",
       "innermost": {
         "display": "l10",
-        "word-tokens": "l10",
         "accentual-metre": "v10.f3"
       }
     },
@@ -7913,7 +7659,6 @@
       "text": " ",
       "innermost": {
         "display": "l10",
-        "word-tokens": "l10",
         "accentual-metre": "v10.f4"
       }
     },
@@ -7961,7 +7706,6 @@
       "text": " ",
       "innermost": {
         "display": "l10",
-        "word-tokens": "l10",
         "accentual-metre": "v10.f5"
       }
     },
@@ -8023,7 +7767,6 @@
       "text": " ",
       "innermost": {
         "display": "l11",
-        "word-tokens": "l11",
         "accentual-metre": "v11.f1"
       }
     },
@@ -8071,7 +7814,6 @@
       "text": " ",
       "innermost": {
         "display": "l11",
-        "word-tokens": "l11",
         "accentual-metre": "v11.f2"
       }
     },
@@ -8103,7 +7845,6 @@
       "text": " ",
       "innermost": {
         "display": "l11",
-        "word-tokens": "l11",
         "accentual-metre": "v11"
       }
     },
@@ -8135,7 +7876,6 @@
       "text": " ",
       "innermost": {
         "display": "l11",
-        "word-tokens": "l11",
         "accentual-metre": "v11.f3"
       }
     },
@@ -8167,7 +7907,6 @@
       "text": " ",
       "innermost": {
         "display": "l11",
-        "word-tokens": "l11",
         "accentual-metre": "v11"
       }
     },
@@ -8199,7 +7938,6 @@
       "text": " ",
       "innermost": {
         "display": "l11",
-        "word-tokens": "l11",
         "accentual-metre": "v11.f4"
       }
     },
@@ -8231,7 +7969,6 @@
       "text": " ",
       "innermost": {
         "display": "l11",
-        "word-tokens": "l11",
         "accentual-metre": "v11"
       }
     },
@@ -8263,7 +8000,6 @@
       "text": " ",
       "innermost": {
         "display": "l11",
-        "word-tokens": "l11",
         "accentual-metre": "v11.f5"
       }
     },
@@ -8325,7 +8061,6 @@
       "text": " ",
       "innermost": {
         "display": "l12",
-        "word-tokens": "l12",
         "accentual-metre": "v12.f1"
       }
     },
@@ -8357,7 +8092,6 @@
       "text": " ",
       "innermost": {
         "display": "l12",
-        "word-tokens": "l12",
         "accentual-metre": "v12"
       }
     },
@@ -8389,7 +8123,6 @@
       "text": " ",
       "innermost": {
         "display": "l12",
-        "word-tokens": "l12",
         "accentual-metre": "v12.f2"
       }
     },
@@ -8421,7 +8154,6 @@
       "text": " ",
       "innermost": {
         "display": "l12",
-        "word-tokens": "l12",
         "accentual-metre": "v12"
       }
     },
@@ -8469,7 +8201,6 @@
       "text": " ",
       "innermost": {
         "display": "l12",
-        "word-tokens": "l12",
         "accentual-metre": "v12"
       }
     },
@@ -8501,7 +8232,6 @@
       "text": " ",
       "innermost": {
         "display": "l12",
-        "word-tokens": "l12",
         "accentual-metre": "v12.f4"
       }
     },
@@ -8533,7 +8263,6 @@
       "text": " ",
       "innermost": {
         "display": "l12",
-        "word-tokens": "l12",
         "accentual-metre": "v12.f4"
       }
     },
@@ -8565,7 +8294,6 @@
       "text": " ",
       "innermost": {
         "display": "l12",
-        "word-tokens": "l12",
         "accentual-metre": "v12"
       }
     },
@@ -8597,7 +8325,6 @@
       "text": " ",
       "innermost": {
         "display": "l12",
-        "word-tokens": "l12",
         "accentual-metre": "v12.f5"
       }
     },
@@ -8659,7 +8386,6 @@
       "text": " ",
       "innermost": {
         "display": "l13",
-        "word-tokens": "l13",
         "accentual-metre": "v13.f1"
       }
     },
@@ -8691,7 +8417,6 @@
       "text": " ",
       "innermost": {
         "display": "l13",
-        "word-tokens": "l13",
         "accentual-metre": "v13"
       }
     },
@@ -8723,7 +8448,6 @@
       "text": " ",
       "innermost": {
         "display": "l13",
-        "word-tokens": "l13",
         "accentual-metre": "v13.f2"
       }
     },
@@ -8771,7 +8495,6 @@
       "text": " ",
       "innermost": {
         "display": "l13",
-        "word-tokens": "l13",
         "accentual-metre": "v13.f3"
       }
     },
@@ -8803,7 +8526,6 @@
       "text": " ",
       "innermost": {
         "display": "l13",
-        "word-tokens": "l13",
         "accentual-metre": "v13"
       }
     },
@@ -8851,7 +8573,6 @@
       "text": " ",
       "innermost": {
         "display": "l13",
-        "word-tokens": "l13",
         "accentual-metre": "v13"
       }
     },
@@ -8883,7 +8604,6 @@
       "text": " ",
       "innermost": {
         "display": "l13",
-        "word-tokens": "l13",
         "accentual-metre": "v13.f5"
       }
     },
@@ -8945,7 +8665,6 @@
       "text": " ",
       "innermost": {
         "display": "l14",
-        "word-tokens": "l14",
         "accentual-metre": "v14.f1"
       }
     },
@@ -8993,7 +8712,6 @@
       "text": " ",
       "innermost": {
         "display": "l14",
-        "word-tokens": "l14",
         "accentual-metre": "v14.f2"
       }
     },
@@ -9025,7 +8743,6 @@
       "text": ", ",
       "innermost": {
         "display": "l14",
-        "word-tokens": "l14",
         "accentual-metre": "v14"
       }
     },
@@ -9057,7 +8774,6 @@
       "text": " ",
       "innermost": {
         "display": "l14",
-        "word-tokens": "l14",
         "accentual-metre": "v14.f3"
       }
     },
@@ -9089,7 +8805,6 @@
       "text": " ",
       "innermost": {
         "display": "l14",
-        "word-tokens": "l14",
         "accentual-metre": "v14"
       }
     },
@@ -9121,7 +8836,6 @@
       "text": " ",
       "innermost": {
         "display": "l14",
-        "word-tokens": "l14",
         "accentual-metre": "v14.f4"
       }
     },
@@ -9169,7 +8883,6 @@
       "text": " ",
       "innermost": {
         "display": "l14",
-        "word-tokens": "l14",
         "accentual-metre": "v14.f5"
       }
     },

@@ -1,0 +1,38 @@
+LORD, who | cre.A|tedst MAN | in WEALTH | and STORE,
+though FOOL|ish.LY | he LOST | the SAME,
+de.CAY|ing MORE | and MORE,
+till HE | be.CAME
+MOST POORE:
+with THEE
+o LET | me RISE
+as LARKS, | har.MO|nious.LY,
+and SING | this DAY | thy VIC|to.RIES:
+then SHALL | the FALL | FUR.ther | the FLIGHT | in ME.
+
+my TEN|der AGE | in SOR|row DID | be.GINNE
+and STILL | with SICK|ness.ES | and SHAME.
+thou DIDST | so PUN|ish SINNE,
+that I | be.CAME
+MOST THINNE.
+with THEE
+LET me | com.BINE,
+and FEEL | thy VIC|to.RIE:
+for, IF | i IMP | my WING | on THINE,
+af.FLIC|tion SHALL | ad.VANCE | the FLIGHT | in ME.
+
+# Metrical reading of Easter Wings                                        (hierarchy 5)
+#
+# poem      poem://herbert/easter-wings
+# text      easter-wings.tei.xml
+# reader    Claude (claude-opus-5-5); AI-assisted draft, awaiting editorial review
+# date      2026-10-02
+# theory    accentual-syllabic, foot-based
+# metre     iambic; feet per line, in each stanza: 5 4 3 2 1 1 2 3 4 5
+#
+# One row per verse line, keyed by the line's xml:id. The text is the TEI line in lower case.
+#
+#   CAPITALS   stressed syllable           .    syllable break inside a word
+#   lower      unstressed syllable         |    foot boundary
+#
+# Only the letters are checked against the TEI, so spacing and punctuation here are free.
+# Lines starting with # are comments and are not compiled.

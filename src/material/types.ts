@@ -1,4 +1,5 @@
-/** A text's id: its file in text-data/, "dickinson". */
+/** A text's id: its folders in corpus/, joined with _, which is also its file in text-data/:
+ * "dickinson_poem-359". */
 export type TextId = string
 
 /** The poem's lines, as loom keeps them: every line of the text, in order, from 0, each with loom's

@@ -4,13 +4,17 @@ import type { LoomSchema, LoomSpan, LoomUnit, LoomTextualComplex } from "./types
 // What loom's models do (loom/src/models), done on the JSON: the substrate and its spans, and the
 // trees of the schemata. Nothing here knows any particular kind of schema.
 
-/** The substrate: the textual complex's lines, in order, each with its id, as loom's Substrate has
- * them. */
+/** The substrate: every passage's blocks, in order (in verse, the poem's lines), each with its id,
+ * as loom's Substrate counts them, through every passage. */
 export function substrateOf(textualComplex: LoomTextualComplex): Substrate {
-  return { lines: textualComplex.lines.map(({ id, text }) => ({ id, text })) }
+  return {
+    lines: textualComplex.passages.flatMap((passage) =>
+      passage.blocks.map(({ id, text }) => ({ id, text })),
+    ),
+  }
 }
 
-/** A loom span as the material's: each [line, offset] pair as a position. */
+/** A loom span as the material's: each [block, offset] pair as a position, a block being a line. */
 export function spanOf(span: LoomSpan): Span {
   const [startLine, startOffset] = span.start
   const [endLine, endOffset] = span.end

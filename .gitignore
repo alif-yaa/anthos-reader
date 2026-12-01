@@ -23,4 +23,5 @@ dist-ssr
 *.sln
 *.sw?
 
-# text-data
+# text-data: what npm run corpus is writing, should a run be stopped half-way
+text-data/.compiling-*

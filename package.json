@@ -11,7 +11,8 @@
     "format:check": "prettier --check .",
     "preview": "vite preview",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "corpus": "node --env-file-if-exists=.env.local scripts/corpus/main.ts"
   },
   "dependencies": {
     "react": "^19.3.1",

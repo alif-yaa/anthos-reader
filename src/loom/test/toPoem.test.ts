@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest"
-import { makeTextualComplex } from "./fixture"
+import { makePassages, makeTextualComplex } from "./fixture"
 import { toPoem } from "../toPoem"
 import type { LoomTextualComplex } from "../types"
 
@@ -11,14 +11,14 @@ function setLineValue(complex: LoomTextualComplex, id: string, value: string | n
 }
 
 describe("toPoem", () => {
-  it("gives the stanzas and lines of the display schema, numbered from 1", () => {
+  it("gives the stanzas and lines of the display schema's verse passage, numbered from 1", () => {
     const poem = toPoem(makeTextualComplex([["one", "two"], ["three"]]))
     expect(poem.stanzas.map((stanza) => stanza.lines.map((line) => line.text))).toEqual([
       ["one", "two"],
       ["three"],
     ])
     expect(poem.stanzas[1]!.lines[0]).toEqual({
-      id: "line3",
+      id: "l3",
       text: "three",
       indexInSubstrate: 2,
       number: 3,
@@ -37,16 +37,28 @@ describe("toPoem", () => {
 
   it("reads a line with no value as unindented", () => {
     const complex = makeTextualComplex([["one"]])
-    setLineValue(complex, "line1", null)
+    setLineValue(complex, "l1", null)
     expect(toPoem(complex).stanzas[0]!.lines[0]!.indent).toBe(0)
   })
 
   it("refuses an indent that is not a whole number from 0, naming the line", () => {
     for (const value of ["2em", "-1", "1.5", ""]) {
       const complex = makeTextualComplex([["one"]])
-      setLineValue(complex, "line1", value)
-      expect(() => toPoem(complex)).toThrow(`line line1 has indent ${JSON.stringify(value)}`)
+      setLineValue(complex, "l1", value)
+      expect(() => toPoem(complex)).toThrow(`line l1 has indent ${JSON.stringify(value)}`)
     }
+  })
+
+  it("gives the stanzas of every verse passage, in order, numbering lines through them all", () => {
+    const poem = toPoem(
+      makePassages([
+        { id: "bird", stanzas: [["A Bird, came down"]] },
+        { id: "flight", stanzas: [["And he unrolled"], ["his feathers"]] },
+      ]),
+    )
+    expect(
+      poem.stanzas.map((stanza) => stanza.lines.map((line) => [line.id, line.number])),
+    ).toEqual([[["bird.l1", 1]], [["flight.l1", 2]], [["flight.l2", 3]]])
   })
 
   it("takes its title and poet from the metadata", () => {
