@@ -73,13 +73,13 @@
 
 .library-item {
   display: grid;
-  grid-template-columns: 20px 44px minmax(0, 1fr) auto;
+  grid-template-columns: 20px 59px minmax(0, 1fr);
   column-gap: 1.5rem;
   border-bottom: 1px solid var(--line);
 }
 
-/* A poem: its index letter, its shape, its first line over its poet and title, its length. The
-   whole row is the link */
+/* A poem: its index letter, its silhouette, its first line over its poet and title. The whole row
+   is the link */
 .library-entry {
   grid-row: 1;
   grid-column: 1 / -1;
@@ -117,19 +117,39 @@
   color: var(--rubric);
 }
 
+/* The silhouette: the first page on its sheet, the further pages behind it. The front sheet's top
+   sits level with the first line's */
 .library-shape {
   display: block;
-  width: 44px;
+  width: 59px;
   height: auto;
-  margin-top: 7px;
+  margin-top: -12px;
 }
 
-.library-shape rect {
-  fill: var(--ink-faint);
+.library-sheet {
+  fill: var(--surface);
+  stroke: var(--line-hover);
+  stroke-width: 1;
 }
 
-.library-entry:hover .library-shape rect {
+.library-block path {
+  fill: var(--paper-sunk);
+  stroke: var(--line-hover);
+  stroke-width: 1;
+  stroke-linejoin: round;
+}
+
+.library-block line {
+  stroke: var(--line);
+  stroke-width: 0.6;
+}
+
+.library-bars rect {
   fill: var(--ink-muted);
+}
+
+.library-entry:hover .library-bars rect {
+  fill: var(--ink);
 }
 
 .library-words {
@@ -153,13 +173,6 @@
   font-size: 0.875rem;
   line-height: 1.25rem;
   color: var(--ink-muted);
-}
-
-.library-facts {
-  padding-top: 4px;
-  font-size: 0.8125rem;
-  color: var(--ink-faint);
-  white-space: nowrap;
 }
 
 /* Development only: the way into Form Practice, under the poet line */
@@ -190,14 +203,14 @@
   outline-offset: 2px;
 }
 
-/* On a narrow screen: a narrower shape, and the length under the poet line */
+/* On a narrow screen: a smaller silhouette */
 @media (max-width: 30rem) {
   .library {
     padding: 2.5rem 16px 4rem;
   }
 
   .library-item {
-    grid-template-columns: 14px 30px minmax(0, 1fr);
+    grid-template-columns: 14px 44px minmax(0, 1fr);
     column-gap: 0.75rem;
   }
 
@@ -207,25 +220,12 @@
   }
 
   .library-shape {
-    width: 30px;
-    margin-top: 6px;
+    width: 44px;
+    margin-top: -9px;
   }
 
   .library-first {
     font-size: 1.125rem;
     line-height: 1.55rem;
-  }
-
-  .library-facts {
-    grid-column: 3;
-    padding-top: 0.25rem;
-  }
-
-  .library-item:has(.library-edit) .library-facts {
-    padding-bottom: 1.875rem;
-  }
-
-  .library-item:has(.library-edit) .library-words {
-    padding-bottom: 0;
   }
 }
