@@ -3,7 +3,7 @@
   "format_version": 2,
   "name": "news-for-the-delphic-oracle",
   "metadata": {
-    "title": "New for the Delphic Oracle",
+    "title": "News for the Delphic Oracle",
     "author": "W. B. Yeats",
     "notes": {
       "tags": []
@@ -23,7 +23,7 @@
         },
         {
           "id": "l3",
-          "text": "And the great water sighed for love,"
+          "text": "And the great waters sighed for love,"
         },
         {
           "id": "l4",
@@ -43,7 +43,7 @@
         },
         {
           "id": "l8",
-          "text": "Tall Pythgoras."
+          "text": "Tall Pythagoras."
         },
         {
           "id": "l9",
@@ -103,7 +103,7 @@
         },
         {
           "id": "l23",
-          "text": "Proferring its sacred laurel crowns,"
+          "text": "Proffering its sacred laurel crowns,"
         },
         {
           "id": "l24",
@@ -111,7 +111,7 @@
         },
         {
           "id": "l25",
-          "text": "Slim adolesence that a nymph has stripped,"
+          "text": "Slim adolescence that a nymph has stripped,"
         },
         {
           "id": "l26",
@@ -229,7 +229,7 @@
           ],
           "end": [
             2,
-            36
+            37
           ],
           "value": "0",
           "parent": "s1"
@@ -299,7 +299,7 @@
           ],
           "end": [
             7,
-            15
+            16
           ],
           "value": "0",
           "parent": "s1"
@@ -565,7 +565,7 @@
           ],
           "end": [
             24,
-            42
+            43
           ],
           "value": "0",
           "parent": "s3"
@@ -920,7 +920,7 @@
           ],
           "end": [
             2,
-            19
+            20
           ],
           "value": null,
           "parent": null
@@ -930,11 +930,11 @@
           "rank": "word",
           "start": [
             2,
-            20
+            21
           ],
           "end": [
             2,
-            26
+            27
           ],
           "value": null,
           "parent": null
@@ -944,11 +944,11 @@
           "rank": "word",
           "start": [
             2,
-            27
+            28
           ],
           "end": [
             2,
-            30
+            31
           ],
           "value": null,
           "parent": null
@@ -958,11 +958,11 @@
           "rank": "word",
           "start": [
             2,
-            31
+            32
           ],
           "end": [
             2,
-            35
+            36
           ],
           "value": null,
           "parent": null
@@ -1312,7 +1312,7 @@
           ],
           "end": [
             7,
-            14
+            15
           ],
           "value": null,
           "parent": null
@@ -2530,7 +2530,7 @@
           ],
           "end": [
             24,
-            15
+            16
           ],
           "value": null,
           "parent": null
@@ -2540,11 +2540,11 @@
           "rank": "word",
           "start": [
             24,
-            16
+            17
           ],
           "end": [
             24,
-            20
+            21
           ],
           "value": null,
           "parent": null
@@ -2554,11 +2554,11 @@
           "rank": "word",
           "start": [
             24,
-            21
+            22
           ],
           "end": [
             24,
-            22
+            23
           ],
           "value": null,
           "parent": null
@@ -2568,11 +2568,11 @@
           "rank": "word",
           "start": [
             24,
-            23
+            24
           ],
           "end": [
             24,
-            28
+            29
           ],
           "value": null,
           "parent": null
@@ -2582,11 +2582,11 @@
           "rank": "word",
           "start": [
             24,
-            29
+            30
           ],
           "end": [
             24,
-            32
+            33
           ],
           "value": null,
           "parent": null
@@ -2596,11 +2596,11 @@
           "rank": "word",
           "start": [
             24,
-            33
+            34
           ],
           "end": [
             24,
-            41
+            42
           ],
           "value": null,
           "parent": null
@@ -3707,9 +3707,9 @@
       ],
       "end": [
         2,
-        19
+        20
       ],
-      "text": "water",
+      "text": "waters",
       "innermost": {
         "display": "l3",
         "word-tokens": "l3.w4"
@@ -3718,11 +3718,11 @@
     {
       "start": [
         2,
-        19
+        20
       ],
       "end": [
         2,
-        20
+        21
       ],
       "text": " ",
       "innermost": {
@@ -3732,11 +3732,11 @@
     {
       "start": [
         2,
-        20
+        21
       ],
       "end": [
         2,
-        26
+        27
       ],
       "text": "sighed",
       "innermost": {
@@ -3747,11 +3747,11 @@
     {
       "start": [
         2,
-        26
+        27
       ],
       "end": [
         2,
-        27
+        28
       ],
       "text": " ",
       "innermost": {
@@ -3761,11 +3761,11 @@
     {
       "start": [
         2,
-        27
+        28
       ],
       "end": [
         2,
-        30
+        31
       ],
       "text": "for",
       "innermost": {
@@ -3776,11 +3776,11 @@
     {
       "start": [
         2,
-        30
+        31
       ],
       "end": [
         2,
-        31
+        32
       ],
       "text": " ",
       "innermost": {
@@ -3790,11 +3790,11 @@
     {
       "start": [
         2,
-        31
+        32
       ],
       "end": [
         2,
-        35
+        36
       ],
       "text": "love",
       "innermost": {
@@ -3805,11 +3805,11 @@
     {
       "start": [
         2,
-        35
+        36
       ],
       "end": [
         2,
-        36
+        37
       ],
       "text": ",",
       "innermost": {
@@ -4491,9 +4491,9 @@
       ],
       "end": [
         7,
-        14
+        15
       ],
-      "text": "Pythgoras",
+      "text": "Pythagoras",
       "innermost": {
         "display": "l8",
         "word-tokens": "l8.w2"
@@ -4502,11 +4502,11 @@
     {
       "start": [
         7,
-        14
+        15
       ],
       "end": [
         7,
-        15
+        16
       ],
       "text": ".",
       "innermost": {
@@ -6613,7 +6613,7 @@
         22,
         10
       ],
-      "text": "Proferring",
+      "text": "Proffering",
       "innermost": {
         "display": "l23",
         "word-tokens": "l23.w1"
@@ -6930,9 +6930,9 @@
       ],
       "end": [
         24,
-        15
+        16
       ],
-      "text": "adolesence",
+      "text": "adolescence",
       "innermost": {
         "display": "l25",
         "word-tokens": "l25.w2"
@@ -6941,11 +6941,11 @@
     {
       "start": [
         24,
-        15
+        16
       ],
       "end": [
         24,
-        16
+        17
       ],
       "text": " ",
       "innermost": {
@@ -6955,11 +6955,11 @@
     {
       "start": [
         24,
-        16
+        17
       ],
       "end": [
         24,
-        20
+        21
       ],
       "text": "that",
       "innermost": {
@@ -6970,11 +6970,11 @@
     {
       "start": [
         24,
-        20
+        21
       ],
       "end": [
         24,
-        21
+        22
       ],
       "text": " ",
       "innermost": {
@@ -6984,11 +6984,11 @@
     {
       "start": [
         24,
-        21
+        22
       ],
       "end": [
         24,
-        22
+        23
       ],
       "text": "a",
       "innermost": {
@@ -6999,11 +6999,11 @@
     {
       "start": [
         24,
-        22
+        23
       ],
       "end": [
         24,
-        23
+        24
       ],
       "text": " ",
       "innermost": {
@@ -7013,11 +7013,11 @@
     {
       "start": [
         24,
-        23
+        24
       ],
       "end": [
         24,
-        28
+        29
       ],
       "text": "nymph",
       "innermost": {
@@ -7028,11 +7028,11 @@
     {
       "start": [
         24,
-        28
+        29
       ],
       "end": [
         24,
-        29
+        30
       ],
       "text": " ",
       "innermost": {
@@ -7042,11 +7042,11 @@
     {
       "start": [
         24,
-        29
+        30
       ],
       "end": [
         24,
-        32
+        33
       ],
       "text": "has",
       "innermost": {
@@ -7057,11 +7057,11 @@
     {
       "start": [
         24,
-        32
+        33
       ],
       "end": [
         24,
-        33
+        34
       ],
       "text": " ",
       "innermost": {
@@ -7071,11 +7071,11 @@
     {
       "start": [
         24,
-        33
+        34
       ],
       "end": [
         24,
-        41
+        42
       ],
       "text": "stripped",
       "innermost": {
@@ -7086,11 +7086,11 @@
     {
       "start": [
         24,
-        41
+        42
       ],
       "end": [
         24,
-        42
+        43
       ],
       "text": ",",
       "innermost": {
